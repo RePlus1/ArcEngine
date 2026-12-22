@@ -1,0 +1,23 @@
+{
+  "formatVersion": 1,
+  "importer": {
+    "name": "ModelImporter",
+    "version": 1
+  },
+  "settings": {
+    "model.id/image/#0": "75000000-0000-0000-0000-000000000006",
+    "model.id/material/$default": "75000000-0000-0000-0000-000000000005",
+    "model.id/material/BlendRed": "75000000-0000-0000-0000-000000000007",
+    "model.id/material/CutoutDoubleSided": "75000000-0000-0000-0000-000000000004",
+    "model.id/material/Textured": "75000000-0000-0000-0000-000000000003",
+    "model.id/mesh/TwoSlots": "75000000-0000-0000-0000-000000000002",
+    "model.live/image/#0": true,
+    "model.live/material/$default": true,
+    "model.live/material/BlendRed": true,
+    "model.live/material/CutoutDoubleSided": true,
+    "model.live/material/Textured": true,
+    "model.live/mesh/TwoSlots": true
+  },
+  "type": "Model",
+  "uuid": "75000000-0000-0000-0000-000000000001"
+}

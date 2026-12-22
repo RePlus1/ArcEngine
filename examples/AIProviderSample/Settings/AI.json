@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "maxConcurrent": 2,
+  "maxQueued": 8,
+  "maxOutstanding": 32,
+  "policy": {
+    "maxRetries": 1,
+    "requestsPerMinute": 20,
+    "tokensPerMinute": 25000,
+    "inputTokenAllowance": 1024,
+    "maxProjectTokens": 100000,
+    "cacheEntries": 8,
+    "cacheMaxBytes": 1048576,
+    "cacheTtlMs": 60000
+  },
+  "providers": {
+    "offline": { "kind": "mock", "model": "scripted-v1" },
+    "offline-slow": { "kind": "mock", "model": "mock-slow" },
+    "offline-timeout": { "kind": "mock", "model": "mock-timeout" },
+    "deepseek": {
+      "endpoint": "https://api.deepseek.com/chat/completions",
+      "model": "deepseek-flash",
+      "credentialRef": "DEEPSEEK_API_KEY",
+      "stream": true,
+      "disableThinking": true,
+      "readTimeoutMs": 20000
+    },
+    "local": {
+      "kind": "local",
+      "endpoint": "http://127.0.0.1:11434/v1/chat/completions",
+      "model": "choose-an-installed-model",
+      "allowLoopbackHttp": true,
+      "stream": true
+    }
+  },
+  "capabilities": {
+    "offline.reply": "offline",
+    "offline.slow": "offline-slow",
+    "offline.timeout": "offline-timeout",
+    "text.general": "deepseek",
+    "local.reply": "local"
+  }
+}

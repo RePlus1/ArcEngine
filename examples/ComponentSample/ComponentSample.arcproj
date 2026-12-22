@@ -1,0 +1,15 @@
+{
+  "formatVersion": 1,
+  "projectUuid": "f75ad278-9cf9-518f-90cf-9859d18acc5c",
+  "name": "Component Composition",
+  "startupScene": "baa1747b-cae8-5d85-a421-af5c9cbe8c5d",
+  "paths": {
+    "assets": "Assets",
+    "scenes": "Assets/Scenes",
+    "scripts": "Assets/Scripts",
+    "settings": "Settings",
+    "cache": ".arc/Cache",
+    "assetDatabase": ".arc/AssetDatabase.json",
+    "autosave": ".arc/Autosave/recovery.arcscene"
+  }
+}

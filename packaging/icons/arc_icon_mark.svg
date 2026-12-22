@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="512" height="512" fill="none">
+  <defs>
+    <linearGradient id="arcA_grad" x1="12" y1="54" x2="52" y2="10" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2EA8FF"/>
+      <stop offset="100%" stop-color="#00E5CC"/>
+    </linearGradient>
+    <linearGradient id="arcCurve_grad" x1="9" y1="41" x2="53" y2="26" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2EA8FF"/>
+      <stop offset="65%" stop-color="#00E5CC"/>
+      <stop offset="100%" stop-color="#2EA8FF"/>
+    </linearGradient>
+    <mask id="arcCutout">
+      <rect width="64" height="64" fill="white"/>
+      <path d="M9 41C17 26 35 21 53 26" stroke="black" stroke-width="6.8" stroke-linecap="round"/>
+    </mask>
+  </defs>
+  <g mask="url(#arcCutout)">
+    <path d="M32 9L12 53H21.5L32 28.5L42.5 53H52L32 9Z" fill="url(#arcA_grad)"/>
+    <path d="M32 9L12 53H16.8L32 19.2V9Z" fill="#FFFFFF" fill-opacity="0.18"/>
+  </g>
+  <path d="M9 41C17 26 35 21 53 26" stroke="url(#arcCurve_grad)" stroke-width="4.5" stroke-linecap="round"/>
+  <path d="M53 17.2L55.2 23.8L61.8 26L55.2 28.2L53 34.8L50.8 28.2L44.2 26L50.8 23.8L53 17.2Z" fill="#00E5CC"/>
+  <path d="M53 21.2L54.1 24.9L57.8 26L54.1 27.1L53 30.8L51.9 27.1L48.2 26L51.9 24.9L53 21.2Z" fill="#FFFFFF"/>
+</svg>

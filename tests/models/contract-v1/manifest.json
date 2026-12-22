@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "license": "CC0-1.0",
+  "origin": "Original synthetic data authored for ArcEngine; no external model downloads",
+  "cases": [
+    {
+      "path": "external.gltf",
+      "expect": "accept",
+      "coverage": "external buffer/texture, multi-node, two material slots, negative/nonuniform scale",
+      "sha256": "fe38d5f1195748182993c8754e4b78904552ea241c21bce7590900b89387d61c"
+    },
+    {
+      "path": "embedded.glb",
+      "expect": "accept",
+      "coverage": "GLB with embedded image and buffer",
+      "sha256": "74fb948a9e4795c3e7cc1f04924c79043fb4b9f523065642b31c18dfc7f6feeb"
+    },
+    {
+      "path": "missing-buffer.gltf",
+      "expect": "reject",
+      "coverage": "missing-resource",
+      "sha256": "a5c0c0241d99ee87a1b4a32d53c4214d18db65f4f647ea5d06bff6b42a062e41"
+    },
+    {
+      "path": "missing-image.gltf",
+      "expect": "reject",
+      "coverage": "missing-resource",
+      "sha256": "76293a8dd1add7ca2f89d2c2e013bcc2b281f408261a489f8910367936fb0601"
+    },
+    {
+      "path": "escape.gltf",
+      "expect": "reject",
+      "coverage": "resource-boundary",
+      "sha256": "2d7111260d91f1dd6a84b1dedcb9dda5845487b3e85fa411c28f0324eace823e"
+    },
+    {
+      "path": "network.gltf",
+      "expect": "reject",
+      "coverage": "unsupported-uri",
+      "sha256": "5fcd26a9e7a5a1367826622433bd32b099cd4edfa7c87ba5b96af9d57d110cd8"
+    },
+    {
+      "path": "bad-range.gltf",
+      "expect": "reject",
+      "coverage": "buffer-range",
+      "sha256": "19633f02c69b6252edc61a89a881e3e00eff67df4d43c235205e7338be268b84"
+    },
+    {
+      "path": "required-extension.gltf",
+      "expect": "reject",
+      "coverage": "unsupported-required-extension",
+      "sha256": "44fb107e681c60b1d09d1e651ea4848ef0679ff4421fd67a4a98b98583760ae9"
+    },
+    {
+      "path": "bad-index.gltf",
+      "expect": "reject",
+      "coverage": "index-range",
+      "sha256": "8d8b3397d0a29480f70f53f4b041a9a0c5d3781c323dbc29e6730add84f93633"
+    },
+    {
+      "path": "truncated.glb",
+      "expect": "reject",
+      "coverage": "container-length",
+      "sha256": "10a50fe0b23e593086128233c83db737964b3658f22e273f74c1c37e91f57e38"
+    },
+    {
+      "path": "invalid-json.gltf",
+      "expect": "reject",
+      "coverage": "json-syntax",
+      "sha256": "638e61c69b53de1e6a1f2f6a5dc9594dd886d61a8abcc2ac085487ba31cecf3f"
+    }
+  ],
+  "files": {
+    "bad-index.bin": "0ef2848ae99339035a807edfafe2398fbadec8660e93354483ff3fdd67109831",
+    "bad-index.gltf": "8d8b3397d0a29480f70f53f4b041a9a0c5d3781c323dbc29e6730add84f93633",
+    "bad-range.gltf": "19633f02c69b6252edc61a89a881e3e00eff67df4d43c235205e7338be268b84",
+    "checker.png": "620edd992210ef75c3db8d80aab7b51249446c5ac83eb465ab79ff328a44e4c5",
+    "embedded.glb": "74fb948a9e4795c3e7cc1f04924c79043fb4b9f523065642b31c18dfc7f6feeb",
+    "escape.gltf": "2d7111260d91f1dd6a84b1dedcb9dda5845487b3e85fa411c28f0324eace823e",
+    "external.gltf": "fe38d5f1195748182993c8754e4b78904552ea241c21bce7590900b89387d61c",
+    "invalid-json.gltf": "638e61c69b53de1e6a1f2f6a5dc9594dd886d61a8abcc2ac085487ba31cecf3f",
+    "missing-buffer.gltf": "a5c0c0241d99ee87a1b4a32d53c4214d18db65f4f647ea5d06bff6b42a062e41",
+    "missing-image.gltf": "76293a8dd1add7ca2f89d2c2e013bcc2b281f408261a489f8910367936fb0601",
+    "network.gltf": "5fcd26a9e7a5a1367826622433bd32b099cd4edfa7c87ba5b96af9d57d110cd8",
+    "required-extension.gltf": "44fb107e681c60b1d09d1e651ea4848ef0679ff4421fd67a4a98b98583760ae9",
+    "triangle.bin": "9e8faba538d5cc9ee22923df86119a078b81dfb253434acb382df7b82940f6f1",
+    "truncated.glb": "10a50fe0b23e593086128233c83db737964b3658f22e273f74c1c37e91f57e38",
+    "LICENSE.txt": "c96dc8321b2cdbc85c39ac9250b9994f3d46e79953a09d1eb10d2966551718fc"
+  }
+}

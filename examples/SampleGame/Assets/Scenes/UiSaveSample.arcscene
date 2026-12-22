@@ -1,0 +1,67 @@
+ARC_SCENE 3
+name "SampleGame UI and Save"
+entity_count 8
+entity 40000000-0000-0000-0000-000000000001 "Camera"
+transform 0 0 0 1 1 none
+camera 1 8 1 0.055 0.075 0.11 1
+sprite 0
+script 0
+rigidbody2d 0
+boxcollider2d 0
+end
+entity 40000000-0000-0000-0000-000000000002 "UI Player"
+transform -2.6 0 0 1 1 none
+camera 0
+sprite 1 none 0.95 0.42 0.2 1 0.8 0.8 2
+script 1 a790ce31-f36b-46af-90ab-25e81c6a0040 1 0
+rigidbody2d 1 2 0 0 0 0 1 1
+boxcollider2d 1 0.8 0.8 0 0 1 0 0 0
+end
+entity 40000000-0000-0000-0000-000000000003 "Key 1"
+transform -1.4 0 0 1 1 none
+camera 0
+sprite 1 none 0.2 0.85 0.45 0.75 0.4 0.4 1
+script 0
+rigidbody2d 0
+boxcollider2d 1 0.4 0.4 0 0 1 0 0 1
+end
+entity 40000000-0000-0000-0000-000000000004 "Key 2"
+transform 0 0 0 1 1 none
+camera 0
+sprite 1 none 0.2 0.85 0.45 0.75 0.4 0.4 1
+script 0
+rigidbody2d 0
+boxcollider2d 1 0.4 0.4 0 0 1 0 0 1
+end
+entity 40000000-0000-0000-0000-000000000005 "Key 3"
+transform 1.4 0 0 1 1 none
+camera 0
+sprite 1 none 0.2 0.85 0.45 0.75 0.4 0.4 1
+script 0
+rigidbody2d 0
+boxcollider2d 1 0.4 0.4 0 0 1 0 0 1
+end
+entity 40000000-0000-0000-0000-000000000006 "Danger Wall"
+transform 3 0 0 1 1 none
+camera 0
+sprite 1 none 0.85 0.2 0.2 1 0.4 6 1
+script 0
+rigidbody2d 0
+boxcollider2d 1 0.4 6 0 0 1 0 0 0
+end
+entity 40000000-0000-0000-0000-000000000007 "Top"
+transform 0 3 0 1 1 none
+camera 0
+sprite 1 none 0.3 0.45 0.7 1 8 0.4 1
+script 0
+rigidbody2d 0
+boxcollider2d 1 8 0.4 0 0 1 0.3 0 0
+end
+entity 40000000-0000-0000-0000-000000000008 "Bottom"
+transform 0 -3 0 1 1 none
+camera 0
+sprite 1 none 0.3 0.45 0.7 1 8 0.4 1
+script 0
+rigidbody2d 0
+boxcollider2d 1 8 0.4 0 0 1 0.3 0 0
+end

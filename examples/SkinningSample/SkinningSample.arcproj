@@ -1,0 +1,15 @@
+{
+  "formatVersion": 1,
+  "name": "Skinning A2",
+  "paths": {
+    "assetDatabase": ".arc/AssetDatabase.json",
+    "assets": "Assets",
+    "autosave": ".arc/Autosave/recovery.arcscene",
+    "cache": ".arc/Cache",
+    "scenes": "Assets/Scenes",
+    "scripts": "Assets/Scripts",
+    "settings": "Settings"
+  },
+  "projectUuid": "e2c4552b-65f6-9cdb-e567-ab76b0967e9f",
+  "startupScene": "017e3b6f-0522-5f6b-3b71-c56ebb098dc7"
+}

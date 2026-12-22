@@ -1,0 +1,46 @@
+ARC_SCENE 15
+name "Flipbook A1"
+physics 0 -9.81000042 0 0 -9.81000042 0
+entity_count 3
+entity 5f53127f-4bf9-cd7c-d09c-53e7a2fc2176 "Hero"
+transform -1.5 0 0 0 0 0 1 1 1 1 none
+camera 0
+sprite 1 889b03d8-a0ad-ec7a-f019-9ad3c33df051 1 1 1 1 1 1 0 0 2 0.5 1 0
+script 1 639f419c-ae3b-6b6f-5341-dbbdd0fea6d9 1 0
+rigidbody2d 0
+boxcollider2d 0
+mesh 0
+RigidBody3D 0
+Collider3D 0
+CharacterController 0
+Animator 1 "{\"animation\":\"30ef0581-5028-373a-74bb-a0b90883baef\",\"initialState\":0,\"loopMode\":0,\"paused\":false,\"speed\":1.0,\"version\":1}"
+extensions "{\"data\":[],\"scripts\":[{\"asset\":\"639f419c-ae3b-6b6f-5341-dbbdd0fea6d9\",\"enabled\":true,\"id\":\"0cf69cef-7e5c-0461-eb34-a130aed16eab\",\"parameters\":{}}]}"
+end
+entity 8621027e-f17e-8b44-8041-a56313db21f6 "Camera"
+transform 0 0 0 0 0 0 1 1 1 1 none
+camera 1 10 1 0.125 0.144999996 0.170000002 1 0 1.04719758 -1 1
+sprite 0
+script 0
+rigidbody2d 0
+boxcollider2d 0
+mesh 0
+RigidBody3D 0
+Collider3D 0
+CharacterController 0
+Animator 0
+extensions "{\"data\":[],\"scripts\":[]}"
+end
+entity b99ea149-1050-cbe1-f67e-85ff34c32c9f "Independent copy"
+transform 1.5 0 0 0 0 0 1 1 1 1 none
+camera 0
+sprite 1 889b03d8-a0ad-ec7a-f019-9ad3c33df051 1 1 1 1 1 1 0 0 2 0.5 1 0
+script 1 639f419c-ae3b-6b6f-5341-dbbdd0fea6d9 1 0
+rigidbody2d 0
+boxcollider2d 0
+mesh 0
+RigidBody3D 0
+Collider3D 0
+CharacterController 0
+Animator 1 "{\"animation\":\"30ef0581-5028-373a-74bb-a0b90883baef\",\"initialState\":0,\"loopMode\":0,\"paused\":false,\"speed\":0.5,\"version\":1}"
+extensions "{\"data\":[],\"scripts\":[{\"asset\":\"639f419c-ae3b-6b6f-5341-dbbdd0fea6d9\",\"enabled\":true,\"id\":\"944147d5-16d6-a7fc-e6b0-4e093e9cf8ba\",\"parameters\":{}}]}"
+end

@@ -1,0 +1,15 @@
+{
+  "formatVersion": 1,
+  "name": "Flipbook Sample",
+  "paths": {
+    "assetDatabase": ".arc/AssetDatabase.json",
+    "assets": "Assets",
+    "autosave": ".arc/Autosave/recovery.arcscene",
+    "cache": ".arc/Cache",
+    "scenes": "Assets/Scenes",
+    "scripts": "Assets/Scripts",
+    "settings": "Settings"
+  },
+  "projectUuid": "4f94cc96-07e5-c809-4031-e974a70b095c",
+  "startupScene": "58f9fd26-51fb-23f4-b64e-869e7f01eec7"
+}

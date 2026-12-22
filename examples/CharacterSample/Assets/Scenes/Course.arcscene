@@ -1,0 +1,120 @@
+ARC_SCENE 12
+name "Character Course"
+physics 0 -9.81 0 0 -9.81 0
+entity_count 9
+entity 59500000-0000-0000-0000-000000000020 "Course mesh"
+transform 0 0 0 0 0 0 1 1 1 1 none
+camera 0
+sprite 0
+script 0
+rigidbody2d 0
+boxcollider2d 0
+mesh 1 "{\"version\": 1, \"mesh\": \"59500000-0000-0000-0000-000000000101\", \"materials\": [], \"enabled\": true}"
+RigidBody3D 1 "{\"version\": 2, \"type\": 0, \"velocity\": [0, 0, 0], \"angular\": [0, 0, 0], \"gravity\": 0, \"linearDamping\": 0, \"angularDamping\": 0, \"continuous\": false, \"planar\": false, \"depth\": 0, \"fixedRotation\": true}"
+Collider3D 1 "{\"version\": 2, \"size\": [1, 1, 1], \"shape\": 4, \"radius\": 0.5, \"halfHeight\": 0.5, \"points\": [], \"mesh\": \"59500000-0000-0000-0000-000000000102\", \"friction\": 0.3, \"restitution\": 0, \"density\": 1, \"trigger\": false, \"category\": 1, \"mask\": 65535}"
+CharacterController 0
+end
+entity 59500000-0000-0000-0000-000000000030 "Moving lift"
+transform 19.5 1.35 0 0 0 0 1 1 1 1 none
+camera 0
+sprite 0
+script 1 59500000-0000-0000-0000-000000000201 1 0
+rigidbody2d 0
+boxcollider2d 0
+mesh 0
+RigidBody3D 1 "{\"version\": 2, \"type\": 1, \"velocity\": [0, 0, 0], \"angular\": [0, 0, 0], \"gravity\": 0, \"linearDamping\": 0, \"angularDamping\": 0, \"continuous\": false, \"planar\": false, \"depth\": 0, \"fixedRotation\": true}"
+Collider3D 1 "{\"version\": 2, \"size\": [3.6, 0.5, 4], \"shape\": 0, \"radius\": 0.5, \"halfHeight\": 0.5, \"points\": [], \"mesh\": \"none\", \"friction\": 0.3, \"restitution\": 0, \"density\": 1, \"trigger\": false, \"category\": 1, \"mask\": 65535}"
+CharacterController 0
+end
+entity 59500000-0000-0000-0000-000000000031 "Lift visual"
+transform 0 0 0 0 0 0 1 3.6 0.5 4 59500000-0000-0000-0000-000000000030
+camera 0
+sprite 0
+script 0
+rigidbody2d 0
+boxcollider2d 0
+mesh 1 "{\"version\": 1, \"mesh\": \"59500000-0000-0000-0000-000000000111\", \"materials\": [], \"enabled\": true}"
+RigidBody3D 0
+Collider3D 0
+CharacterController 0
+end
+entity 59500000-0000-0000-0000-000000000040 "Checkpoint"
+transform 7.5 2 0 0 0 0 1 1 1 1 none
+camera 0
+sprite 0
+script 0
+rigidbody2d 0
+boxcollider2d 0
+mesh 0
+RigidBody3D 1 "{\"version\": 2, \"type\": 0, \"velocity\": [0, 0, 0], \"angular\": [0, 0, 0], \"gravity\": 0, \"linearDamping\": 0, \"angularDamping\": 0, \"continuous\": false, \"planar\": false, \"depth\": 0, \"fixedRotation\": true}"
+Collider3D 1 "{\"version\": 2, \"size\": [0.5, 5, 4], \"shape\": 0, \"radius\": 0.5, \"halfHeight\": 0.5, \"points\": [], \"mesh\": \"none\", \"friction\": 0.3, \"restitution\": 0, \"density\": 1, \"trigger\": true, \"category\": 1, \"mask\": 65535}"
+CharacterController 0
+end
+entity 59500000-0000-0000-0000-000000000041 "Goal"
+transform 24 2.5 0 0 0 0 1 1 1 1 none
+camera 0
+sprite 0
+script 0
+rigidbody2d 0
+boxcollider2d 0
+mesh 0
+RigidBody3D 1 "{\"version\": 2, \"type\": 0, \"velocity\": [0, 0, 0], \"angular\": [0, 0, 0], \"gravity\": 0, \"linearDamping\": 0, \"angularDamping\": 0, \"continuous\": false, \"planar\": false, \"depth\": 0, \"fixedRotation\": true}"
+Collider3D 1 "{\"version\": 2, \"size\": [1, 5, 4], \"shape\": 0, \"radius\": 0.5, \"halfHeight\": 0.5, \"points\": [], \"mesh\": \"none\", \"friction\": 0.3, \"restitution\": 0, \"density\": 1, \"trigger\": true, \"category\": 1, \"mask\": 65535}"
+CharacterController 0
+end
+entity 59500000-0000-0000-0000-000000000042 "Goal marker"
+transform 24 3.1 0 0 0 0 1 1 1 1 none
+camera 0
+sprite 1 none .98 .7 .25 1 .6 1.8 0 1 0 .5 1 0
+script 0
+rigidbody2d 0
+boxcollider2d 0
+mesh 0
+RigidBody3D 0
+Collider3D 0
+CharacterController 0
+end
+entity 59500000-0000-0000-0000-000000000010 "Runner"
+transform 0 0.93 0 0 0 0 1 1 1 1 none
+camera 0
+sprite 0
+script 1 59500000-0000-0000-0000-000000000200 1 6
+script_param "autoplay" bool 0
+script_param "spatial" bool 0
+script_param "platform" string "59500000-0000-0000-0000-000000000030"
+script_param "checkpoint" string "59500000-0000-0000-0000-000000000040"
+script_param "goal" string "59500000-0000-0000-0000-000000000041"
+script_param "nextScene" string "59500000-0000-0000-0000-000000000003"
+rigidbody2d 0
+boxcollider2d 0
+mesh 0
+RigidBody3D 0
+Collider3D 0
+CharacterController 1 "{\"version\": 2, \"radius\": 0.3, \"halfHeight\": 0.6, \"speed\": 4, \"acceleration\": 30, \"airControl\": 0.4, \"jumpSpeed\": 6, \"gravityScale\": 1, \"maxSlopeDegrees\": 45, \"stepHeight\": 0.3, \"stickDistance\": 0.3, \"maxPushForce\": 100, \"category\": 1, \"mask\": 65535, \"mode\": 1, \"planeOrigin\": [0, 0, 0], \"planeNormal\": [0, 0, 1], \"planeAxis\": [1, 0, 0]}"
+end
+entity 59500000-0000-0000-0000-000000000011 "Runner Sprite"
+transform 0 0 0 0 0 0 1 1 1 1 59500000-0000-0000-0000-000000000010
+camera 0
+sprite 1 none .98 .7 .25 1 .6 1.8 0 1 0 .5 1 0
+script 0
+rigidbody2d 0
+boxcollider2d 0
+mesh 0
+RigidBody3D 0
+Collider3D 0
+CharacterController 0
+end
+entity 59500000-0000-0000-0000-000000000012 "Camera"
+transform 2 3.3 14 0 0 0 1 1 1 1 none
+camera 1 10 1 .035 .05 .08 1 0 1.04719755 .1 150
+sprite 0
+script 1 59500000-0000-0000-0000-000000000202 1 2
+script_param "runner" string "59500000-0000-0000-0000-000000000010"
+script_param "spatial" bool 0
+rigidbody2d 0
+boxcollider2d 0
+mesh 0
+RigidBody3D 0
+Collider3D 0
+CharacterController 0
+end

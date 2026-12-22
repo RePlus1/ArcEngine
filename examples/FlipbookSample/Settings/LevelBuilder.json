@@ -1,0 +1,25 @@
+{
+  "brush": {
+    "offset": 0.0,
+    "plane": 0,
+    "rotationMax": 0.0,
+    "rotationMin": 0.0,
+    "scaleMax": 1.0,
+    "scaleMin": 1.0,
+    "seed": 1,
+    "spacing": 1.0
+  },
+  "groups": {
+    "Assets/Scenes/Main.arcscene": null,
+    "unsaved:97c6b9bd-ab10-5e72-0b56-0fa0f1b2d9c4:0": null,
+    "unsaved:97c6b9bd-ab10-5e72-0b56-0fa0f1b2d9c4:2": null,
+    "unsaved:d18576d6-c107-312a-d55e-9ce9d3c15e0a:0": null,
+    "unsaved:d18576d6-c107-312a-d55e-9ce9d3c15e0a:3": null,
+    "unsaved:e81e8b74-26db-f352-a026-2247722ca8b3:0": null,
+    "unsaved:e81e8b74-26db-f352-a026-2247722ca8b3:2": null
+  },
+  "painted": {},
+  "palette": [],
+  "project": "4f94cc96-07e5-c809-4031-e974a70b095c",
+  "version": 1
+}

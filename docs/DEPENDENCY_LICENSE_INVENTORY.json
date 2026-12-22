@@ -1,0 +1,351 @@
+{
+  "date": "2026-12-06",
+  "source": "Installed x64-windows share copyrights and SPDX; metadata CC0 is not the library license",
+  "projectLicense": "MIT",
+  "packages": [
+    {
+      "name": "bgfx",
+      "version": "1.129.8940-496#1",
+      "licenseExpressionFromMatchingPort": "BSD-2-Clause AND CC0-1.0",
+      "copyrightSha256": "76f1e6edbc24d66134b9296c266e23b6495c097f67cd73bee6427a993db95318",
+      "source": "git+https://github.com/Microsoft/vcpkg@4bf01fdbfc053cd0a55f0794ac38c28ddb37d04a",
+      "upstreamSources": [
+        "https://github.com/bkaradzic/bgfx.cmake/releases/download/v1.129.8940-496/bgfx.cmake.v1.129.8940-496.tar.gz"
+      ]
+    },
+    {
+      "name": "box2d",
+      "version": "3.2.0",
+      "licenseExpressionFromMatchingPort": "NOASSERTION; read preserved copyright text",
+      "copyrightSha256": "68a3e676d7e94093b102d5cba0d4e04af812040d6f230c3db67a6664574e43d2",
+      "source": "git+https://github.com/Microsoft/vcpkg@f9a3fac7dc8b543ffefeb202d89aa55535a7e6a5",
+      "upstreamSources": [
+        "git+https://github.com/erincatto/Box2D@v3.2.0"
+      ]
+    },
+    {
+      "name": "catch2",
+      "version": "3.16.1",
+      "licenseExpressionFromMatchingPort": "BSL-1.0 AND BSD-3-Clause",
+      "copyrightSha256": "7a428d4dd510cb634a6694330df7f4e6d84546edd42d18ab79b95a3d6f2fe824",
+      "source": "git+https://github.com/Microsoft/vcpkg@594a7d0539335dcd1e9f2f138b5edf7ee16c8192",
+      "upstreamSources": [
+        "git+https://github.com/catchorg/Catch2@v3.16.1",
+        "https://raw.githubusercontent.com/Kitware/CMake/af7ecc8c294d153b0120813776e1fa11c5bfe4a1/LICENSE.rst"
+      ]
+    },
+    {
+      "name": "cgltf",
+      "version": "1.15",
+      "licenseExpressionFromMatchingPort": "MIT",
+      "copyrightSha256": "f619925f80ef862497aaf8e8155ef218fa6a2190055129523ca3df9119a9ba95",
+      "source": "git+https://github.com/Microsoft/vcpkg@ca743d6f86c5b711e9ae0440df5804ab9a2cf1b3",
+      "upstreamSources": [
+        "git+https://github.com/jkuhlmann/cgltf@v1.15"
+      ]
+    },
+    {
+      "name": "double-conversion",
+      "version": "3.4.0",
+      "licenseExpressionFromMatchingPort": "NOASSERTION; read preserved copyright text",
+      "copyrightSha256": "4af93c12062c58058378de2397dc1c92bbff9ddfb1d583a01c84127557ce97ca",
+      "source": "git+https://github.com/Microsoft/vcpkg@dde04ced6dca235e927274ecff2261da0d5ec8a9",
+      "upstreamSources": [
+        "git+https://github.com/google/double-conversion@v3.4.0"
+      ]
+    },
+    {
+      "name": "egl-registry",
+      "version": "2025-05-27",
+      "licenseExpressionFromMatchingPort": "Apache-2.0",
+      "copyrightSha256": "5d77554ffc974ce346430a01a30be8176ca5c46fb1b53a7233291195ded592d3",
+      "source": "git+https://github.com/Microsoft/vcpkg@980ed62fded868a1cb66460b32704aca030af013",
+      "upstreamSources": [
+        "git+https://github.com/KhronosGroup/EGL-Registry@3ae2b7c48690d2ce13cc6db3db02dfc0572be65e"
+      ]
+    },
+    {
+      "name": "fmt",
+      "version": "12.2.1",
+      "licenseExpressionFromMatchingPort": "MIT",
+      "copyrightSha256": "a65fcc5a1095fc33cc37e4fff69366e49d7e92f613558a2b95ed1b70e33758b4",
+      "source": "git+https://github.com/Microsoft/vcpkg@4a2eaa993a4f1f26f204d3b47ff3b2f2c5d29df4",
+      "upstreamSources": [
+        "https://github.com/fmtlib/fmt/commit/588b3a0f8f6a8bcf2a959cae882d5b2703e86737.patch?full_index=1",
+        "git+https://github.com/fmtlib/fmt@12.2.1"
+      ]
+    },
+    {
+      "name": "glm",
+      "version": "1.0.3",
+      "licenseExpressionFromMatchingPort": "MIT",
+      "copyrightSha256": "62d2d642c7d054d4fb4c9b42faad617d6c88fcd91e317f8035aa9f277cc159c3",
+      "source": "git+https://github.com/Microsoft/vcpkg@fbe815929bda5a29c7d1890ddae28f31e8fe4f5d",
+      "upstreamSources": [
+        "git+https://github.com/g-truc/glm@1.0.3"
+      ]
+    },
+    {
+      "name": "glslang",
+      "version": "16.4.0",
+      "licenseExpressionFromMatchingPort": null,
+      "copyrightSha256": "17e70c676e1521ff3e4686f04a2053d93a7e28a33be8de7ec37ab0ff72feb677",
+      "source": "git+https://github.com/Microsoft/vcpkg@91187b2bc60cade5f717c9007116af1ebd98802e",
+      "upstreamSources": [
+        "git+https://github.com/KhronosGroup/glslang@16.4.0"
+      ]
+    },
+    {
+      "name": "joltphysics",
+      "version": "5.6.0#1",
+      "licenseExpressionFromMatchingPort": "NOASSERTION; read preserved copyright text",
+      "copyrightSha256": "800abe35d64ad9defd636ff1ee8c961e06f0ebca3ef8d10083e8aa0e8ef86ac3",
+      "source": "git+https://github.com/Microsoft/vcpkg@459e842b1521f5c365acaf110a7a1635f201569c",
+      "upstreamSources": [
+        "git+https://github.com/jrouwe/JoltPhysics@v5.6.0"
+      ]
+    },
+    {
+      "name": "libsquish",
+      "version": "1.15#15",
+      "licenseExpressionFromMatchingPort": "MIT",
+      "copyrightSha256": "a6b8c383bf3ab28460d6507484d605dd722e03971606f0cd3032a3af682b63a5",
+      "source": "git+https://github.com/Microsoft/vcpkg@ecb0749a64ddbd3f602fdf03150a4388b8996395",
+      "upstreamSources": [
+        "https://sourceforge.net/projects/libsquish/files//libsquish-1.15.tgz"
+      ]
+    },
+    {
+      "name": "lodepng",
+      "version": "2021-12-04#1",
+      "licenseExpressionFromMatchingPort": "NOASSERTION; read preserved copyright text",
+      "copyrightSha256": "bdafa318b8e637d600ca1b60545e894881977a16a16b74809c95e805701621e3",
+      "source": "git+https://github.com/Microsoft/vcpkg@744376b1eace2fdab47d24858d7d1e79f32eefa3",
+      "upstreamSources": [
+        "git+https://github.com/lvandeve/lodepng@8c6a9e30576f07bf470ad6f09458a2dcd7a6a84a"
+      ]
+    },
+    {
+      "name": "lua",
+      "version": "5.4.8",
+      "licenseExpressionFromMatchingPort": "NOASSERTION; read preserved copyright text",
+      "copyrightSha256": "32a2adbaf0d6ae5b0cdd56afe4ee5059d58c540a2f9ad90a346f31cb4b3fa3ef",
+      "source": "git+https://github.com/Microsoft/vcpkg@062ae235ae46d4bce8b00be2c74667e0763cc2c1",
+      "upstreamSources": [
+        "https://www.lua.org/ftp/lua-5.4.8.tar.gz"
+      ]
+    },
+    {
+      "name": "md4c",
+      "version": "0.6.0",
+      "licenseExpressionFromMatchingPort": "MIT",
+      "copyrightSha256": "e547c9a66c120b19f9838a1f7c2f51137f5c71ba27b70c3611b673f2cdb4e02e",
+      "source": "git+https://github.com/Microsoft/vcpkg@ccd5096ac5f246d55dffbc9de83c15e7f410f876",
+      "upstreamSources": [
+        "git+https://github.com/mity/md4c@v0.6.0"
+      ]
+    },
+    {
+      "name": "meshoptimizer",
+      "version": "1.3",
+      "licenseExpressionFromMatchingPort": "MIT",
+      "copyrightSha256": "d2e2c757f6033bfea19796f6fecf7f76260270df2fe29891870a6e06e0780d4b",
+      "source": "git+https://github.com/Microsoft/vcpkg@4a0240d95712f3680f03d06cc502db5be59982e4",
+      "upstreamSources": [
+        "git+https://github.com/zeux/meshoptimizer@v1.3"
+      ]
+    },
+    {
+      "name": "mgnlibs",
+      "version": "2019-09-29#2",
+      "licenseExpressionFromMatchingPort": "MIT",
+      "copyrightSha256": "fbd215ea10688f29f5c4d578ed1a45a2b9feb2aaa901c1cc9a2623903a315a81",
+      "source": "git+https://github.com/Microsoft/vcpkg@1713a84947406acff6800ccc47f68951394b424d",
+      "upstreamSources": [
+        "git+https://github.com/mattiasgustavsson/libs@9a6e7205caecbe336e41aebdc9c79a5c47daa5ec"
+      ]
+    },
+    {
+      "name": "miniaudio",
+      "version": "0.11.26",
+      "licenseExpressionFromMatchingPort": "NOASSERTION; read preserved copyright text",
+      "copyrightSha256": "457f1b500e0adf6bc059edddfa78a2f62012e7c3bb43476c20e0bd23b25ba0eb",
+      "source": "git+https://github.com/Microsoft/vcpkg@e8bbb3c059e4d1a14b1d5c167889a5a4664e5490",
+      "upstreamSources": [
+        "git+https://github.com/mackron/miniaudio@0.11.26"
+      ]
+    },
+    {
+      "name": "miniz",
+      "version": "3.1.2",
+      "licenseExpressionFromMatchingPort": "MIT",
+      "copyrightSha256": "0115478d567121238cf6cc1c0c361926cf07a49d9e4c9e66da97fac6a01646b3",
+      "source": "git+https://github.com/Microsoft/vcpkg@85041514d19702c1f963dcf1fc8bfaf9c640a9fe",
+      "upstreamSources": [
+        "git+https://github.com/richgel999/miniz@3.1.2"
+      ]
+    },
+    {
+      "name": "nlohmann-json",
+      "version": "3.12.0#2",
+      "licenseExpressionFromMatchingPort": "NOASSERTION; read preserved copyright text",
+      "copyrightSha256": "46a65cffd1ea955132d95a8dd921640714a8d6b537d2e4e482d31145ae95b603",
+      "source": "git+https://github.com/Microsoft/vcpkg@ac3b8821cf486e45dd543bef2a4ba1d1ba230258",
+      "upstreamSources": [
+        "git+https://github.com/nlohmann/json@v3.12.0"
+      ]
+    },
+    {
+      "name": "opengl",
+      "version": "2022-12-04#3",
+      "licenseExpressionFromMatchingPort": null,
+      "copyrightSha256": "222b59aa68905b150c26ece05550b48390ef40791ac9e13abbc194cdd60b5c54",
+      "source": "git+https://github.com/Microsoft/vcpkg@c3ae71738f88449ebcd781cef60d9a253fa091d4",
+      "upstreamSources": []
+    },
+    {
+      "name": "opengl-registry",
+      "version": "2026-08-03",
+      "licenseExpressionFromMatchingPort": "NOASSERTION; read preserved copyright text",
+      "copyrightSha256": "c56ffb0cc40bd972c1b2d4759828b89f7860471f5ba52eedde7a4ddb4664cef5",
+      "source": "git+https://github.com/Microsoft/vcpkg@afb3b830710697505bc6d59cb1fbed9ca29c7e99",
+      "upstreamSources": [
+        "git+https://github.com/KhronosGroup/OpenGL-Registry@e8f7cd0e35ac8d6f5667a021ff83d04b1fec41ef"
+      ]
+    },
+    {
+      "name": "pcre2",
+      "version": "10.49#2",
+      "licenseExpressionFromMatchingPort": "BSD-3-Clause WITH PCRE2-exception",
+      "copyrightSha256": "02a3cadc3feab27c46e809c84265a3aba2b61b6cf3fda5e7508d1ae4bd5ae4b1",
+      "source": "git+https://github.com/Microsoft/vcpkg@53bb7f4499d752b9e4d725b8b419ff225fef76e6",
+      "upstreamSources": [
+        "git+https://github.com/PCRE2Project/pcre2@pcre2-10.49",
+        "https://api.github.com/repos/PCRE2Project/pcre2/contents/deps/sljit?ref=pcre2-10.49",
+        "git+https://github.com/zherczeg/sljit@de0259c7aaf36aa40cba8014f3fad3edde9307f9"
+      ]
+    },
+    {
+      "name": "qtbase",
+      "version": "6.11.3#1",
+      "licenseExpressionFromMatchingPort": null,
+      "copyrightSha256": "859e6297aeb2c5d4c6a989e5c0f3d6159a4bb86ce60c3a61c74aa3c420e4c17a",
+      "source": "git+https://github.com/Microsoft/vcpkg@3ec12f28ebb2de67ae625b33e06ca97dbafb3327",
+      "upstreamSources": [
+        "https://download.qt.io/archive/qt/6.11/6.11.3/submodules/qtbase-everywhere-src-6.11.3.tar.xz"
+      ]
+    },
+    {
+      "name": "sdl3",
+      "version": "3.4.20",
+      "licenseExpressionFromMatchingPort": "Zlib AND MIT AND Apache-2.0 AND BSD-3-Clause",
+      "copyrightSha256": "a07a67f78bbeea16b26fae318f516dc381723c714d8a3bf1329b18250477617f",
+      "source": "git+https://github.com/Microsoft/vcpkg@79ca2c99a945e8ab4cd7ea0e109227b70a29602c",
+      "upstreamSources": [
+        "git+https://github.com/libsdl-org/SDL@release-3.4.20"
+      ]
+    },
+    {
+      "name": "sol2",
+      "version": "3.5.0#1",
+      "licenseExpressionFromMatchingPort": "NOASSERTION; read preserved copyright text",
+      "copyrightSha256": "4e171f2251b1170c0a6c9e836a36605565eee238cd64abf50ad43a01c9412ce4",
+      "source": "git+https://github.com/Microsoft/vcpkg@b3089bcbf6e652b82348192c6289d0ba2d0d9fe7",
+      "upstreamSources": [
+        "git+https://github.com/ThePhD/sol2@v3.5.0"
+      ]
+    },
+    {
+      "name": "spdlog",
+      "version": "1.17.0#1",
+      "licenseExpressionFromMatchingPort": "MIT",
+      "copyrightSha256": "d678c20826e1392578508e1c78649a1e3c31bda05ef4388d967dbd654461b140",
+      "source": "git+https://github.com/Microsoft/vcpkg@c42bb1e74ab55b299d7fe52e68d0ab7b5dee165c",
+      "upstreamSources": [
+        "https://github.com/gabime/spdlog/commit/1685e694c5cd8328280c48f8b94b1281c17c6fee.patch?full_index=1",
+        "https://github.com/gabime/spdlog/commit/d5af52d903ed69f96c7350155e94aeff248b31eb.patch?full_index=1",
+        "git+https://github.com/gabime/spdlog@v1.17.0"
+      ]
+    },
+    {
+      "name": "spirv-cross",
+      "version": "1.4.363.0",
+      "licenseExpressionFromMatchingPort": "NOASSERTION; read preserved copyright text",
+      "copyrightSha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "source": "git+https://github.com/Microsoft/vcpkg@5a3ca3d7dfb924d86756ac080d4ebf3c34c76dde",
+      "upstreamSources": [
+        "git+https://github.com/KhronosGroup/SPIRV-Cross@vulkan-sdk-1.4.363.0"
+      ]
+    },
+    {
+      "name": "spirv-headers",
+      "version": "1.4.363.0",
+      "licenseExpressionFromMatchingPort": "NOASSERTION; read preserved copyright text",
+      "copyrightSha256": "ea43b1de38a6f90c488800d66dec1ed671e68cda530266bc96951fb5b6307613",
+      "source": "git+https://github.com/Microsoft/vcpkg@8bd1d3ac1c445bbb8c9f20ec31eb034f5164b412",
+      "upstreamSources": [
+        "git+https://github.com/KhronosGroup/SPIRV-Headers@vulkan-sdk-1.4.363.0"
+      ]
+    },
+    {
+      "name": "spirv-tools",
+      "version": "1.4.363.0",
+      "licenseExpressionFromMatchingPort": "Apache-2.0",
+      "copyrightSha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "source": "git+https://github.com/Microsoft/vcpkg@f30b2ee84d59e44ee89625da7c1adac05ba93695",
+      "upstreamSources": [
+        "git+https://github.com/KhronosGroup/SPIRV-Tools@vulkan-sdk-1.4.363.0"
+      ]
+    },
+    {
+      "name": "stb",
+      "version": "2026-08-02",
+      "licenseExpressionFromMatchingPort": null,
+      "copyrightSha256": "5d7ecc83c3fb8ede1839c2a511b39f83e5cad6007b68b4a95f5fcbfc79956679",
+      "source": "git+https://github.com/Microsoft/vcpkg@06d8f21f98364f713ee45cd2183cb10d2ac026a8",
+      "upstreamSources": [
+        "git+https://github.com/nothings/stb@2c980bb59875b0d32144a71867fbdebb2f77cd20"
+      ]
+    },
+    {
+      "name": "tinyexr",
+      "version": "3.2.0",
+      "licenseExpressionFromMatchingPort": "BSD-3-Clause",
+      "copyrightSha256": "d70fad9fc1ea223b4c7cea554f8b7956568779453e00e4ffde0c4d5262e3ab10",
+      "source": "git+https://github.com/Microsoft/vcpkg@101fd6df35a688b68a75999b592bebc4c72a2ebf",
+      "upstreamSources": [
+        "git+https://github.com/syoyo/tinyexr@v3.2.0"
+      ]
+    },
+    {
+      "name": "vcpkg-cmake",
+      "version": "2025-08-07",
+      "licenseExpressionFromMatchingPort": "MIT",
+      "copyrightSha256": "1ee376fc340e0aa6ad6a3581c94126e741468705096ac92263048a21daa86460",
+      "source": "git+https://github.com/Microsoft/vcpkg@16b9390dfeaca6df7288ba3f827e40e48e5fc942",
+      "upstreamSources": []
+    },
+    {
+      "name": "vcpkg-cmake-config",
+      "version": "2026-07-21",
+      "licenseExpressionFromMatchingPort": "MIT",
+      "copyrightSha256": "04b60f99a43bfd7fefdc8364b24aac704a2160cef969b75ba6a38b62dc4c4b70",
+      "source": "git+https://github.com/Microsoft/vcpkg@51befcb03097f8d19c1c59f9ec3625e69d85322a",
+      "upstreamSources": []
+    },
+    {
+      "name": "zlib",
+      "version": "1.4",
+      "licenseExpressionFromMatchingPort": "Zlib",
+      "copyrightSha256": "e32ff4e00d9d94930537635291da39e7e612703334bf6fde8c7f1686fe8a45a2",
+      "source": "git+https://github.com/Microsoft/vcpkg@318707972085eef7ea54f533c69040b05e3bf6b6",
+      "upstreamSources": [
+        "git+https://github.com/madler/zlib@v1.4"
+      ]
+    }
+  ],
+  "notes": [
+    "NOASSERTION means the matching cached port manifest is unavailable; the copyright notice is still present and hash-verified. Do not infer a license from the SPDX metadata dataLicense.",
+    "The complete installed notice set includes development tools and libraries not linked into Player."
+  ]
+}

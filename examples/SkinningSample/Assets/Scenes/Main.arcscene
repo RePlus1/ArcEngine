@@ -1,0 +1,46 @@
+ARC_SCENE 15
+name "A2 GPU reference"
+physics 0 -9.81000042 0 0 -9.81000042 0
+entity_count 3
+entity 083ca422-b13f-d37d-520e-e89482b3285d "Reference"
+transform 1.10000002 0 0 0 0 0 1 1 1 1 none
+camera 0
+sprite 0
+script 0
+rigidbody2d 0
+boxcollider2d 0
+mesh 1 "{\"enabled\":true,\"materials\":[],\"mesh\":\"826adab3-c833-d34d-600c-3c3952a92156\",\"version\":1}"
+RigidBody3D 0
+Collider3D 0
+CharacterController 0
+Animator 0
+extensions "{\"data\":[],\"scripts\":[]}"
+end
+entity 2f20fddf-ef38-6808-b46c-ba5fb6621589 "Camera"
+transform 0 0 5 0 0 0 1 1 1 1 none
+camera 1 4 1 0 0 0 1 0 1.04719758 0.100000001 100
+sprite 0
+script 0
+rigidbody2d 0
+boxcollider2d 0
+mesh 0
+RigidBody3D 0
+Collider3D 0
+CharacterController 0
+Animator 0
+extensions "{\"data\":[],\"scripts\":[]}"
+end
+entity bd34bbad-c1e9-25e2-7a94-366da4c65a89 "Posed"
+transform -1.10000002 0 0 0 0 0 1 1 1 1 none
+camera 0
+sprite 0
+script 0
+rigidbody2d 0
+boxcollider2d 0
+mesh 1 "{\"enabled\":true,\"materials\":[],\"mesh\":\"826adab3-c833-d34d-600c-3c3952a92156\",\"version\":1}"
+RigidBody3D 0
+Collider3D 0
+CharacterController 0
+Animator 0
+extensions "{\"data\":[],\"scripts\":[]}"
+end

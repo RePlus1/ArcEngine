@@ -1,0 +1,33 @@
+{
+  "formatVersion": 1,
+  "importer": {
+    "name": "ModelImporter",
+    "version": 1
+  },
+  "settings": {
+    "model.cacheVersion": 3,
+    "model.default/826adab3-c833-d34d-600c-3c3952a92156/0": "ea6c872a-f4c6-2344-f6b1-3174451e49f4",
+    "model.default/b4f10db1-42fd-2826-afc4-3df784d57a22/0": "ea6c872a-f4c6-2344-f6b1-3174451e49f4",
+    "model.dependency/826adab3-c833-d34d-600c-3c3952a92156": "0d82dca3-4cca-d89e-0fe9-99955ac23dac",
+    "model.dependency/826adab3-c833-d34d-600c-3c3952a92156/mesh": "b4f10db1-42fd-2826-afc4-3df784d57a22",
+    "model.dependency/ba8a20d7-fb14-4cbb-c71f-8feb54a399bc/skeleton/0": "0d82dca3-4cca-d89e-0fe9-99955ac23dac",
+    "model.id/clip/Motion": "ba8a20d7-fb14-4cbb-c71f-8feb54a399bc",
+    "model.id/material/$default": "039fe2d8-2ed1-7611-0a4b-4845e422f10d",
+    "model.id/material/PanelMaterial": "ea6c872a-f4c6-2344-f6b1-3174451e49f4",
+    "model.id/mesh/Panel": "b4f10db1-42fd-2826-afc4-3df784d57a22",
+    "model.id/skeleton/Rig": "0d82dca3-4cca-d89e-0fe9-99955ac23dac",
+    "model.id/skinned/MeshNode": "826adab3-c833-d34d-600c-3c3952a92156",
+    "model.input/Models/rig.bin": "8f0e62a6f430ec57cdbfb8b30647f448cd2206d04d5a26654f01dd944cd5bb5f",
+    "model.input/Models/rig.gltf": "517330ef74dac97ee939160370391ca5a4859be340aea24fd8c386c0e31c119c",
+    "model.live/clip/Motion": true,
+    "model.live/material/$default": true,
+    "model.live/material/PanelMaterial": true,
+    "model.live/mesh/Panel": true,
+    "model.live/skeleton/Rig": true,
+    "model.live/skinned/MeshNode": true,
+    "model.slots/826adab3-c833-d34d-600c-3c3952a92156": 1,
+    "model.slots/b4f10db1-42fd-2826-afc4-3df784d57a22": 1
+  },
+  "type": "Model",
+  "uuid": "b0a232dc-dec0-5bbb-5cf2-5015338560eb"
+}

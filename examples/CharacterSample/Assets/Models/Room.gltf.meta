@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "importer": {
+    "name": "ModelImporter",
+    "version": 1
+  },
+  "settings": {
+    "collision.static": true,
+    "model.cacheVersion": 2,
+    "model.default/59500000-0000-0000-0000-000000000121/0": "25948ba1-8712-970a-3749-2963f4ee4ff2",
+    "model.id/collision/Room": "59500000-0000-0000-0000-000000000122",
+    "model.id/material/#0": "25948ba1-8712-970a-3749-2963f4ee4ff2",
+    "model.id/material/$default": "6a7aa9e3-4973-20ef-7fd1-6ecdc6dac976",
+    "model.id/mesh/Room": "59500000-0000-0000-0000-000000000121",
+    "model.input/Models/Room.gltf": "91c2f208f4fb1ef4155365d6827466863c9c887c8a131bfd27efd97f393886f1",
+    "model.live/collision/Room": true,
+    "model.live/material/#0": true,
+    "model.live/material/$default": true,
+    "model.live/mesh/Room": true,
+    "model.slots/59500000-0000-0000-0000-000000000121": 1
+  },
+  "type": "Model",
+  "uuid": "59500000-0000-0000-0000-000000000120"
+}

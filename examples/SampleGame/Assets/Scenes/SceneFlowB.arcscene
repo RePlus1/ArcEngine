@@ -1,0 +1,69 @@
+ARC_SCENE 3
+name "SampleGame Scene B"
+entity_count 8
+entity 10000000-0000-0000-0000-000000000001 "Camera"
+transform 0 0 0 1 1 none
+camera 1 8 1 0.055 0.075 0.11 1
+sprite 0
+script 0
+rigidbody2d 0
+boxcollider2d 0
+end
+entity 10000000-0000-0000-0000-000000000002 "Player - Physics"
+transform -2 0 0 1 1 none
+camera 0
+sprite 1 none 0.95 0.42 0.2 1 0.8 0.8 2
+script 1 a790ce31-f36b-46af-90ab-25e81c6a0020 1 0
+rigidbody2d 1 2 0 0 0 0 1 1
+boxcollider2d 1 0.8 0.8 0 0 1 0 0 0
+end
+entity 10000000-0000-0000-0000-000000000003 "Pickup Trigger"
+transform 0 0 0 1 1 none
+camera 0
+sprite 1 none 0.2 0.85 0.45 0.45 1.2 2.5 1
+script 0
+rigidbody2d 0
+boxcollider2d 1 1.2 2.5 0 0 1 0 0 1
+end
+entity 10000000-0000-0000-0000-000000000004 "Wall"
+transform 2 0 0 1 1 none
+camera 0
+sprite 1 none 0.3 0.45 0.7 1 1 6 1
+script 0
+rigidbody2d 0
+boxcollider2d 1 1 6 0 0 1 0.3 0 0
+end
+entity 10000000-0000-0000-0000-000000000005 "Top Wall"
+transform -1.5 3 0 1 1 none
+camera 0
+sprite 1 none 0.3 0.45 0.7 1 7 0.4 1
+script 0
+rigidbody2d 0
+boxcollider2d 1 7 0.4 0 0 1 0.3 0 0
+end
+entity 10000000-0000-0000-0000-000000000006 "Bottom Wall"
+transform -1.5 -3 0 1 1 none
+camera 0
+sprite 1 none 0.3 0.45 0.7 1 7 0.4 1
+script 0
+rigidbody2d 0
+boxcollider2d 1 7 0.4 0 0 1 0.3 0 0
+end
+entity 10000000-0000-0000-0000-000000000007 "Left Wall"
+transform -4.5 0 0 1 1 none
+camera 0
+sprite 1 none 0.3 0.45 0.7 1 0.4 6 1
+script 0
+rigidbody2d 0
+boxcollider2d 1 0.4 6 0 0 1 0.3 0 0
+end
+entity 30000000-0000-0000-0000-000000000003 "Scene B Controller"
+transform 0 0 0 1 1 none
+camera 0
+sprite 0
+script 1 a790ce31-f36b-46af-90ab-25e81c6a0030 1 2
+script_param "next_scene" uuid a790ce31-f36b-46af-90ab-25e81c6a0033
+script_param "spawn_on_create" bool 1
+rigidbody2d 0
+boxcollider2d 0
+end

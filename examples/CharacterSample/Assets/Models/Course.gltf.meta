@@ -1,0 +1,24 @@
+{
+  "formatVersion": 1,
+  "importer": {
+    "name": "ModelImporter",
+    "version": 1
+  },
+  "settings": {
+    "collision.static": true,
+    "model.cacheVersion": 2,
+    "model.default/59500000-0000-0000-0000-000000000101/0": "1295f70c-e9bf-22a4-8020-dcecf578926c",
+    "model.id/collision/Course": "59500000-0000-0000-0000-000000000102",
+    "model.id/material/#0": "1295f70c-e9bf-22a4-8020-dcecf578926c",
+    "model.id/material/$default": "b9ec864f-31fe-b2ab-ac41-f2f0a6ec1099",
+    "model.id/mesh/Course": "59500000-0000-0000-0000-000000000101",
+    "model.input/Models/Course.gltf": "77703b4de8707e2872aeca15d6af711afdef66268ee643ab9a4c0b343f6ecfb2",
+    "model.live/collision/Course": true,
+    "model.live/material/#0": true,
+    "model.live/material/$default": true,
+    "model.live/mesh/Course": true,
+    "model.slots/59500000-0000-0000-0000-000000000101": 1
+  },
+  "type": "Model",
+  "uuid": "59500000-0000-0000-0000-000000000100"
+}

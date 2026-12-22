@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="256" height="256" fill="none">
+  <defs>
+    <linearGradient id="cam_sel_grad" x1="10" y1="50" x2="54" y2="16" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2EA8FF"/>
+      <stop offset="100%" stop-color="#00E5CC"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer High-Contrast Dark Halo Shield -->
+  <g fill="#11151D" stroke="#11151D" stroke-width="6" stroke-linejoin="round">
+    <circle cx="20" cy="21" r="8.5"/>
+    <circle cx="35.5" cy="19.5" r="9.5"/>
+    <rect x="12" y="28" width="29" height="21" rx="4.5"/>
+    <path d="M41 33.5L54 26.5V50.5L41 43.5V33.5Z"/>
+  </g>
+  <!-- Film Reels -->
+  <circle cx="20" cy="21" r="8.5" fill="#2EA8FF"/>
+  <circle cx="20" cy="21" r="3.2" fill="#11151D"/>
+  <circle cx="35.5" cy="19.5" r="9.5" fill="url(#cam_sel_grad)"/>
+  <circle cx="35.5" cy="19.5" r="3.6" fill="#11151D"/>
+  <!-- Camera Body -->
+  <rect x="12" y="28" width="29" height="21" rx="4.5" fill="url(#cam_sel_grad)"/>
+  <rect x="16.5" y="33" width="11" height="4" rx="2" fill="#FFFFFF" fill-opacity="0.45"/>
+  <circle cx="34.5" cy="42.5" r="2.3" fill="#FFFFFF"/>
+  <!-- Lens Hood Cone -->
+  <path d="M41 33.5L54 26.5V50.5L41 43.5V33.5Z" fill="#00E5CC"/>
+  <path d="M41 33.5L54 26.5V34L41 37.5V33.5Z" fill="#FFFFFF" fill-opacity="0.28"/>
+</svg>

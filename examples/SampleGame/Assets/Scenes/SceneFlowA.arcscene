@@ -1,0 +1,19 @@
+ARC_SCENE 3
+name "SampleGame Scene A"
+entity_count 2
+entity 30000000-0000-0000-0000-000000000001 "Camera"
+transform 0 0 0 1 1 none
+camera 1 8 1 0.055 0.075 0.11 1
+sprite 0
+script 0
+rigidbody2d 0
+boxcollider2d 0
+end
+entity 30000000-0000-0000-0000-000000000002 "Scene A Controller"
+transform 0 0 0 1 1 none
+camera 0
+sprite 1 none 0.2 0.55 0.85 1 3 2 1
+script 1 a790ce31-f36b-46af-90ab-25e81c6a0030 1 0
+rigidbody2d 0
+boxcollider2d 0
+end

@@ -1,0 +1,15 @@
+{
+  "formatVersion": 1,
+  "projectUuid": "f2a4380e-aa55-4f1a-aa6d-791f8e0f0063",
+  "name": "ArcEngine Spatial Sample",
+  "startupScene": "a790ce31-f36b-46af-90ab-25e81c6a0063",
+  "paths": {
+    "assets": "Assets",
+    "scenes": "Assets/Scenes",
+    "scripts": "Assets/Scripts",
+    "settings": "Settings",
+    "cache": ".arc/Cache",
+    "assetDatabase": ".arc/AssetDatabase.json",
+    "autosave": ".arc/Autosave/recovery.arcscene"
+  }
+}

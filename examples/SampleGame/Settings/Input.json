@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "actions": {
+    "MoveLeft": [
+      "A",
+      "Left"
+    ],
+    "MoveRight": [
+      "D",
+      "Right"
+    ],
+    "MoveUp": [
+      "W",
+      "Up"
+    ],
+    "MoveDown": [
+      "S",
+      "Down"
+    ],
+    "Pause": [
+      "Escape"
+    ],
+    "Reset": [
+      "Space"
+    ],
+    "Turn": [
+      "MouseLeft"
+    ],
+    "Diagnostic": [
+      "E"
+    ],
+    "NextScene": [
+      "N"
+    ],
+    "SpawnPrefab": [
+      "P"
+    ]
+  },
+  "axes": {
+    "MoveX": {
+      "negative": "MoveLeft",
+      "positive": "MoveRight"
+    },
+    "MoveY": {
+      "negative": "MoveDown",
+      "positive": "MoveUp"
+    }
+  }
+}

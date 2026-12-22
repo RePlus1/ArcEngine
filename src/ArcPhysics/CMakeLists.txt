@@ -1,0 +1,6 @@
+add_library(ArcPhysics STATIC PhysicsWorld2D.cpp PhysicsWorld3D.cpp ScenePhysics.cpp)
+add_library(Arc::Physics ALIAS ArcPhysics)
+set_target_properties(ArcPhysics PROPERTIES AUTOMOC OFF AUTOUIC OFF AUTORCC OFF)
+target_include_directories(ArcPhysics PUBLIC ${PROJECT_SOURCE_DIR}/include)
+target_link_libraries(ArcPhysics PUBLIC Arc::Core PRIVATE box2d::box2d Jolt::Jolt)
+target_compile_features(ArcPhysics PUBLIC cxx_std_20)

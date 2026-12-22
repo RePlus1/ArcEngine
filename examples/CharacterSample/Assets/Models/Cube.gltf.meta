@@ -1,0 +1,21 @@
+{
+  "formatVersion": 1,
+  "importer": {
+    "name": "ModelImporter",
+    "version": 1
+  },
+  "settings": {
+    "model.cacheVersion": 2,
+    "model.default/59500000-0000-0000-0000-000000000111/0": "bf140f33-c0df-a8d3-10c5-f3832a4e1aab",
+    "model.id/material/#0": "bf140f33-c0df-a8d3-10c5-f3832a4e1aab",
+    "model.id/material/$default": "d682a5a1-1651-1b62-e09e-f9c5f5ebf135",
+    "model.id/mesh/Cube": "59500000-0000-0000-0000-000000000111",
+    "model.input/Models/Cube.gltf": "0db377fbebefd5035460d69c7cbe87d6784281fb105f1e9d982449dc7a872151",
+    "model.live/material/#0": true,
+    "model.live/material/$default": true,
+    "model.live/mesh/Cube": true,
+    "model.slots/59500000-0000-0000-0000-000000000111": 1
+  },
+  "type": "Model",
+  "uuid": "59500000-0000-0000-0000-000000000110"
+}

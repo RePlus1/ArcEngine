@@ -1,0 +1,18 @@
+ARC_SCENE 1
+name "Runtime Regression Scene"
+entity_count 3
+entity 00000000-0000-0000-0000-000000000001 "Main Camera"
+transform 0 0 0 1 1 none
+camera 1 7 1 0.0549999997 0.075000003 0.109999999 1
+sprite 0
+end
+entity 00000000-0000-0000-0000-000000000002 "Back Sprite"
+transform -1.25 0 0 1 1 none
+camera 0
+sprite 1 none 0.159999996 0.479999989 0.879999995 1 2.5 2.5 0
+end
+entity 00000000-0000-0000-0000-000000000003 "Front Sprite"
+transform 0.899999976 0.200000003 0.25 1 1 none
+camera 0
+sprite 1 none 0.949999988 0.419999987 0.200000003 0.899999976 2 1.60000002 1
+end

@@ -1,0 +1,19 @@
+ARC_PREFAB 5
+root ca2b73da-576c-1f94-7b2a-4bf1337680d2
+ARC_SCENE 14
+name "Logic graph"
+physics 0 -9.81000042 0 0 -9.81000042 0
+entity_count 1
+entity ca2b73da-576c-1f94-7b2a-4bf1337680d2 "Logic graph"
+transform 0 0 0 0 0 0 1 1 1 1 none
+camera 0
+sprite 1 none 0.300000012 0.800000012 0.400000006 1 1 1 0 0 2 0.5 1 0
+script 1 eea30967-fd07-8bf4-6641-fb34f0322790 1 0
+rigidbody2d 0
+boxcollider2d 0
+mesh 0
+RigidBody3D 0
+Collider3D 0
+CharacterController 0
+extensions "{\"data\":[],\"scripts\":[{\"asset\":\"eea30967-fd07-8bf4-6641-fb34f0322790\",\"enabled\":true,\"id\":\"604237c1-5e11-3a7a-8d20-2a52ee23fbc4\",\"parameters\":{}}]}"
+end

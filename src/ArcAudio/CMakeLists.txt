@@ -1,0 +1,6 @@
+add_library(ArcAudio STATIC ProjectAudio.cpp)
+add_library(Arc::Audio ALIAS ArcAudio)
+set_target_properties(ArcAudio PROPERTIES AUTOMOC OFF AUTOUIC OFF AUTORCC OFF)
+target_include_directories(ArcAudio PUBLIC ${PROJECT_SOURCE_DIR}/include PRIVATE ${MINIAUDIO_INCLUDE_DIR})
+target_link_libraries(ArcAudio PUBLIC Arc::Core Arc::Assets Arc::Project)
+target_compile_features(ArcAudio PUBLIC cxx_std_20)

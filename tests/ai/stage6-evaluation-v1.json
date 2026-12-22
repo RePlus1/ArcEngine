@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "provider": "deepseek",
+  "maxRequests": 4,
+  "maxTotalOutputTokens": 40,
+  "thinking": false,
+  "retries": 0,
+  "requestTimeoutMs": 15000,
+  "firstTextP95BudgetMs": 5000,
+  "totalP95BudgetMs": 10000,
+  "ownerCallMaxBudgetMs": 250,
+  "requiredPasses": 4,
+  "cases": [
+    {"id":"english_exact","prompt":"Reply exactly OK. No punctuation.","expected":"OK","stream":true,"maxOutputTokens":8},
+    {"id":"arithmetic","prompt":"What is 2+3? Reply only the number.","expected":"5","stream":false,"maxOutputTokens":8},
+    {"id":"chinese_exact","prompt":"只回复两个字：你好","expected":"你好","stream":true,"maxOutputTokens":8},
+    {"id":"json_text","prompt":"Return only this JSON object: {\"ok\":true}. No markdown.","jsonObject":{"ok":true},"stream":false,"maxOutputTokens":16}
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "clips": [
+    {
+      "frames": [
+        {
+          "duration": 0.125,
+          "texture": "889b03d8-a0ad-ec7a-f019-9ad3c33df051"
+        }
+      ],
+      "loop": true,
+      "markers": [
+        {
+          "name": "entered",
+          "payload": "Idle",
+          "time": 0.0
+        }
+      ],
+      "name": "Idle"
+    },
+    {
+      "frames": [
+        {
+          "duration": 0.125,
+          "texture": "889b03d8-a0ad-ec7a-f019-9ad3c33df051"
+        },
+        {
+          "duration": 0.125,
+          "texture": "a03aa2d0-666b-da37-13ec-222556220d51"
+        },
+        {
+          "duration": 0.125,
+          "texture": "0c373a3c-d00a-c846-207a-872f713e7341"
+        },
+        {
+          "duration": 0.125,
+          "texture": "014352b2-f56d-f99b-1488-34487b3f4d53"
+        }
+      ],
+      "loop": true,
+      "markers": [
+        {
+          "name": "entered",
+          "payload": "Run",
+          "time": 0.0
+        },
+        {
+          "name": "footstep",
+          "payload": "left",
+          "time": 0.125
+        },
+        {
+          "name": "footstep",
+          "payload": "right",
+          "time": 0.375
+        }
+      ],
+      "name": "Run"
+    },
+    {
+      "frames": [
+        {
+          "duration": 0.125,
+          "texture": "0c373a3c-d00a-c846-207a-872f713e7341"
+        },
+        {
+          "duration": 0.125,
+          "texture": "014352b2-f56d-f99b-1488-34487b3f4d53"
+        }
+      ],
+      "loop": false,
+      "markers": [
+        {
+          "name": "entered",
+          "payload": "Jump",
+          "time": 0.0
+        },
+        {
+          "name": "footstep",
+          "payload": "left",
+          "time": 0.125
+        }
+      ],
+      "name": "Jump"
+    },
+    {
+      "frames": [
+        {
+          "duration": 0.125,
+          "texture": "889b03d8-a0ad-ec7a-f019-9ad3c33df051"
+        },
+        {
+          "duration": 0.125,
+          "texture": "014352b2-f56d-f99b-1488-34487b3f4d53"
+        }
+      ],
+      "loop": false,
+      "markers": [
+        {
+          "name": "entered",
+          "payload": "Hurt",
+          "time": 0.0
+        },
+        {
+          "name": "footstep",
+          "payload": "left",
+          "time": 0.125
+        }
+      ],
+      "name": "Hurt"
+    }
+  ],
+  "format": "ARC_FLIPBOOK",
+  "version": 1
+}

@@ -1,0 +1,4944 @@
+{
+  "materialKeys": [
+    "mode",
+    "base_color",
+    "emissive",
+    "metallic",
+    "roughness",
+    "normal_scale",
+    "occlusion",
+    "toon_bands",
+    "alpha_mode",
+    "alpha_cutoff",
+    "double_sided",
+    "base_texture",
+    "normal_texture",
+    "metallic_roughness_texture",
+    "occlusion_texture",
+    "emissive_texture"
+  ],
+  "completions": [
+    {
+      "id": "Quaternion",
+      "group": "",
+      "name": "Quaternion",
+      "params": [
+        [
+          "x",
+          "number"
+        ],
+        [
+          "y",
+          "number"
+        ],
+        [
+          "z",
+          "number"
+        ],
+        [
+          "w",
+          "number"
+        ]
+      ],
+      "returns": "Quaternion",
+      "access": "行为",
+      "environment": "Editor Play / Player",
+      "limit": "实体脚本沙箱",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Quaternion",
+      "error": "参数错误抛出 Lua 错误",
+      "example": "Quaternion(x, y, z, w)"
+    },
+    {
+      "id": "Vec3",
+      "group": "",
+      "name": "Vec3",
+      "params": [
+        [
+          "x",
+          "number"
+        ],
+        [
+          "y",
+          "number"
+        ],
+        [
+          "z",
+          "number"
+        ]
+      ],
+      "returns": "Vec3",
+      "access": "行为",
+      "environment": "Editor Play / Player",
+      "limit": "实体脚本沙箱",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Vec3",
+      "error": "参数错误抛出 Lua 错误",
+      "example": "Vec3(x, y, z)"
+    },
+    {
+      "id": "params",
+      "group": "",
+      "name": "params",
+      "params": [],
+      "returns": "table",
+      "access": "只读字段",
+      "environment": "Editor Play / Player",
+      "limit": "实体脚本沙箱",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "params",
+      "error": "宿主值仅供读取",
+      "example": "params"
+    },
+    {
+      "id": "print",
+      "group": "",
+      "name": "print",
+      "params": [
+        [
+          "...",
+          "any"
+        ]
+      ],
+      "returns": "void",
+      "access": "行为",
+      "environment": "Editor Play / Player",
+      "limit": "实体脚本沙箱",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "print",
+      "error": "参数错误抛出 Lua 错误",
+      "example": "print(...)"
+    },
+    {
+      "id": "require",
+      "group": "",
+      "name": "require",
+      "params": [
+        [
+          "name",
+          "string"
+        ]
+      ],
+      "returns": "any",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "实体脚本沙箱",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "require",
+      "error": "参数错误抛出 Lua 错误",
+      "example": "require(name)"
+    },
+    {
+      "id": "script_instance_id",
+      "group": "",
+      "name": "script_instance_id",
+      "params": [],
+      "returns": "string",
+      "access": "只读字段",
+      "environment": "Editor Play / Player",
+      "limit": "实体脚本沙箱",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "script_instance_id",
+      "error": "宿主值仅供读取",
+      "example": "script_instance_id"
+    },
+    {
+      "id": "Animation.play",
+      "group": "Animation",
+      "name": "play",
+      "params": [
+        [
+          "state",
+          "string"
+        ],
+        [
+          "restart",
+          "boolean?"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "行为",
+      "environment": "Editor Play / Player",
+      "limit": "动画图用状态 UUID，Flipbook 用名称。参数操作仅动画图",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Animation.play",
+      "error": "拒绝返回 false",
+      "example": "Animation.play(state, restart)"
+    },
+    {
+      "id": "Animation.reset_trigger",
+      "group": "Animation",
+      "name": "reset_trigger",
+      "params": [
+        [
+          "name",
+          "string"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "行为",
+      "environment": "Editor Play / Player",
+      "limit": "动画图用状态 UUID，Flipbook 用名称。参数操作仅动画图",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Animation.reset_trigger",
+      "error": "拒绝返回 false",
+      "example": "Animation.reset_trigger(name)"
+    },
+    {
+      "id": "Animation.sample",
+      "group": "Animation",
+      "name": "sample",
+      "params": [],
+      "returns": "table",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "动画图用状态 UUID，Flipbook 用名称。参数操作仅动画图",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Animation.sample",
+      "error": "参数错误抛出 Lua 错误",
+      "example": "Animation.sample()"
+    },
+    {
+      "id": "Animation.seek",
+      "group": "Animation",
+      "name": "seek",
+      "params": [
+        [
+          "time",
+          "number"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "行为",
+      "environment": "Editor Play / Player",
+      "limit": "动画图用状态 UUID，Flipbook 用名称。参数操作仅动画图",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Animation.seek",
+      "error": "拒绝返回 false",
+      "example": "Animation.seek(time)"
+    },
+    {
+      "id": "Animation.set_bool",
+      "group": "Animation",
+      "name": "set_bool",
+      "params": [
+        [
+          "name",
+          "string"
+        ],
+        [
+          "value",
+          "boolean"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "行为",
+      "environment": "Editor Play / Player",
+      "limit": "动画图用状态 UUID，Flipbook 用名称。参数操作仅动画图",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Animation.set_bool",
+      "error": "拒绝返回 false",
+      "example": "Animation.set_bool(name, value)"
+    },
+    {
+      "id": "Animation.set_number",
+      "group": "Animation",
+      "name": "set_number",
+      "params": [
+        [
+          "name",
+          "string"
+        ],
+        [
+          "value",
+          "number"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "行为",
+      "environment": "Editor Play / Player",
+      "limit": "动画图用状态 UUID，Flipbook 用名称。参数操作仅动画图",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Animation.set_number",
+      "error": "拒绝返回 false",
+      "example": "Animation.set_number(name, value)"
+    },
+    {
+      "id": "Animation.set_paused",
+      "group": "Animation",
+      "name": "set_paused",
+      "params": [
+        [
+          "paused",
+          "boolean"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "行为",
+      "environment": "Editor Play / Player",
+      "limit": "动画图用状态 UUID，Flipbook 用名称。参数操作仅动画图",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Animation.set_paused",
+      "error": "拒绝返回 false",
+      "example": "Animation.set_paused(paused)"
+    },
+    {
+      "id": "Animation.set_speed",
+      "group": "Animation",
+      "name": "set_speed",
+      "params": [
+        [
+          "speed",
+          "number"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "行为",
+      "environment": "Editor Play / Player",
+      "limit": "动画图用状态 UUID，Flipbook 用名称。参数操作仅动画图",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Animation.set_speed",
+      "error": "拒绝返回 false",
+      "example": "Animation.set_speed(speed)"
+    },
+    {
+      "id": "Animation.set_time_scale",
+      "group": "Animation",
+      "name": "set_time_scale",
+      "params": [
+        [
+          "scale",
+          "number"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "行为",
+      "environment": "Editor Play / Player",
+      "limit": "动画图用状态 UUID，Flipbook 用名称。参数操作仅动画图",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Animation.set_time_scale",
+      "error": "拒绝返回 false",
+      "example": "Animation.set_time_scale(scale)"
+    },
+    {
+      "id": "Animation.trigger",
+      "group": "Animation",
+      "name": "trigger",
+      "params": [
+        [
+          "name",
+          "string"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "行为",
+      "environment": "Editor Play / Player",
+      "limit": "动画图用状态 UUID，Flipbook 用名称。参数操作仅动画图",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Animation.trigger",
+      "error": "拒绝返回 false",
+      "example": "Animation.trigger(name)"
+    },
+    {
+      "id": "Audio.play",
+      "group": "Audio",
+      "name": "play",
+      "params": [
+        [
+          "id",
+          "string"
+        ],
+        [
+          "volume",
+          "number"
+        ],
+        [
+          "loop",
+          "boolean?"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "行为",
+      "environment": "Editor Play / Player",
+      "limit": "需音频后端及已登记资源",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Audio.play",
+      "error": "拒绝返回 false",
+      "example": "Audio.play(id, volume, loop)"
+    },
+    {
+      "id": "Audio.set_looping",
+      "group": "Audio",
+      "name": "set_looping",
+      "params": [
+        [
+          "id",
+          "string"
+        ],
+        [
+          "loop",
+          "boolean"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "行为",
+      "environment": "Editor Play / Player",
+      "limit": "需音频后端及已登记资源",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Audio.set_looping",
+      "error": "拒绝返回 false",
+      "example": "Audio.set_looping(id, loop)"
+    },
+    {
+      "id": "Audio.set_volume",
+      "group": "Audio",
+      "name": "set_volume",
+      "params": [
+        [
+          "id",
+          "string"
+        ],
+        [
+          "volume",
+          "number"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "行为",
+      "environment": "Editor Play / Player",
+      "limit": "需音频后端及已登记资源",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Audio.set_volume",
+      "error": "拒绝返回 false",
+      "example": "Audio.set_volume(id, volume)"
+    },
+    {
+      "id": "Audio.stop",
+      "group": "Audio",
+      "name": "stop",
+      "params": [
+        [
+          "id",
+          "string"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "行为",
+      "environment": "Editor Play / Player",
+      "limit": "需音频后端及已登记资源",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Audio.stop",
+      "error": "拒绝返回 false",
+      "example": "Audio.stop(id)"
+    },
+    {
+      "id": "Box2D.get_velocity",
+      "group": "Box2D",
+      "name": "get_velocity",
+      "params": [],
+      "returns": "number,number",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "仅 Box2D",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Box2D.get_velocity",
+      "error": "参数错误抛出 Lua 错误",
+      "example": "Box2D.get_velocity()"
+    },
+    {
+      "id": "Box2D.overlap_point_xy",
+      "group": "Box2D",
+      "name": "overlap_point_xy",
+      "params": [
+        [
+          "x",
+          "number"
+        ],
+        [
+          "y",
+          "number"
+        ],
+        [
+          "filter",
+          "table?"
+        ]
+      ],
+      "returns": "table",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "仅 Box2D",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Box2D.overlap_point_xy",
+      "error": "参数错误抛出 Lua 错误",
+      "example": "Box2D.overlap_point_xy(x, y, filter)"
+    },
+    {
+      "id": "Box2D.raycast_xy",
+      "group": "Box2D",
+      "name": "raycast_xy",
+      "params": [
+        [
+          "x",
+          "number"
+        ],
+        [
+          "y",
+          "number"
+        ],
+        [
+          "dx",
+          "number"
+        ],
+        [
+          "dy",
+          "number"
+        ],
+        [
+          "filter",
+          "table?"
+        ]
+      ],
+      "returns": "table",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "仅 Box2D",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Box2D.raycast_xy",
+      "error": "参数错误抛出 Lua 错误",
+      "example": "Box2D.raycast_xy(x, y, dx, dy, filter)"
+    },
+    {
+      "id": "Box2D.set_velocity",
+      "group": "Box2D",
+      "name": "set_velocity",
+      "params": [
+        [
+          "x",
+          "number"
+        ],
+        [
+          "y",
+          "number"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "写",
+      "environment": "Editor Play / Player",
+      "limit": "仅 Box2D",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Box2D.set_velocity",
+      "error": "拒绝返回 false，保留原值",
+      "example": "Box2D.set_velocity(x, y)"
+    },
+    {
+      "id": "Character.jump",
+      "group": "Character",
+      "name": "jump",
+      "params": [],
+      "returns": "boolean",
+      "access": "行为",
+      "environment": "Editor Play / Player",
+      "limit": "Jolt CharacterController",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Character.jump",
+      "error": "参数、后端或上下文不符抛出 Lua 错误",
+      "example": "Character.jump()"
+    },
+    {
+      "id": "Character.move",
+      "group": "Character",
+      "name": "move",
+      "params": [
+        [
+          "intent",
+          "Vec3"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "行为",
+      "environment": "Editor Play / Player",
+      "limit": "Jolt CharacterController",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Character.move",
+      "error": "参数、后端或上下文不符抛出 Lua 错误",
+      "example": "Character.move(intent)"
+    },
+    {
+      "id": "Character.move_planar",
+      "group": "Character",
+      "name": "move_planar",
+      "params": [
+        [
+          "x",
+          "number"
+        ],
+        [
+          "y",
+          "number"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "行为",
+      "environment": "Editor Play / Player",
+      "limit": "Jolt CharacterController",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Character.move_planar",
+      "error": "参数、后端或上下文不符抛出 Lua 错误",
+      "example": "Character.move_planar(x, y)"
+    },
+    {
+      "id": "Character.state",
+      "group": "Character",
+      "name": "state",
+      "params": [],
+      "returns": "table",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "Jolt CharacterController",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Character.state",
+      "error": "参数、后端或上下文不符抛出 Lua 错误",
+      "example": "Character.state()"
+    },
+    {
+      "id": "Character.teleport",
+      "group": "Character",
+      "name": "teleport",
+      "params": [
+        [
+          "position",
+          "Vec3"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "行为",
+      "environment": "Editor Play / Player",
+      "limit": "Jolt CharacterController",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Character.teleport",
+      "error": "参数、后端或上下文不符抛出 Lua 错误",
+      "example": "Character.teleport(position)"
+    },
+    {
+      "id": "Component.BoxCollider2D.entity",
+      "group": "Component.BoxCollider2D",
+      "name": "entity",
+      "params": [],
+      "returns": "string",
+      "access": "只读字段",
+      "environment": "Editor Play / Player",
+      "limit": "需存活目标组件",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Component.BoxCollider2D.entity",
+      "error": "宿主值仅供读取",
+      "example": "p.entity"
+    },
+    {
+      "id": "Component.BoxCollider2D.is_trigger",
+      "group": "Component.BoxCollider2D",
+      "name": "is_trigger",
+      "params": [],
+      "returns": "boolean",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "需存活目标组件",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Component.BoxCollider2D.is_trigger",
+      "error": "无效句柄返回 nil、空值或哨兵",
+      "example": "p.is_trigger()"
+    },
+    {
+      "id": "Component.Camera.entity",
+      "group": "Component.Camera",
+      "name": "entity",
+      "params": [],
+      "returns": "string",
+      "access": "只读字段",
+      "environment": "Editor Play / Player",
+      "limit": "需存活目标组件",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Component.Camera.entity",
+      "error": "宿主值仅供读取",
+      "example": "p.entity"
+    },
+    {
+      "id": "Component.Camera.get_clipping",
+      "group": "Component.Camera",
+      "name": "get_clipping",
+      "params": [],
+      "returns": "table?",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "需存活目标组件",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Component.Camera.get_clipping",
+      "error": "无效句柄返回 nil、空值或哨兵",
+      "example": "p.get_clipping()"
+    },
+    {
+      "id": "Component.Camera.get_orthographic_height",
+      "group": "Component.Camera",
+      "name": "get_orthographic_height",
+      "params": [],
+      "returns": "number?",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "需存活目标组件",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Component.Camera.get_orthographic_height",
+      "error": "无效句柄返回 nil、空值或哨兵",
+      "example": "p.get_orthographic_height()"
+    },
+    {
+      "id": "Component.Camera.get_projection",
+      "group": "Component.Camera",
+      "name": "get_projection",
+      "params": [],
+      "returns": "integer",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "需存活目标组件",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Component.Camera.get_projection",
+      "error": "无效句柄返回 nil、空值或哨兵",
+      "example": "p.get_projection()"
+    },
+    {
+      "id": "Component.Camera.get_vertical_fov",
+      "group": "Component.Camera",
+      "name": "get_vertical_fov",
+      "params": [],
+      "returns": "number?",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "需存活目标组件",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Component.Camera.get_vertical_fov",
+      "error": "无效句柄返回 nil、空值或哨兵",
+      "example": "p.get_vertical_fov()"
+    },
+    {
+      "id": "Component.Camera.set_clipping",
+      "group": "Component.Camera",
+      "name": "set_clipping",
+      "params": [
+        [
+          "near",
+          "number"
+        ],
+        [
+          "far",
+          "number"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "写",
+      "environment": "Editor Play / Player",
+      "limit": "需存活目标组件",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Component.Camera.set_clipping",
+      "error": "拒绝返回 false，保留原值",
+      "example": "p.set_clipping(near, far)"
+    },
+    {
+      "id": "Component.Camera.set_orthographic_height",
+      "group": "Component.Camera",
+      "name": "set_orthographic_height",
+      "params": [
+        [
+          "value",
+          "number"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "写",
+      "environment": "Editor Play / Player",
+      "limit": "需存活目标组件",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Component.Camera.set_orthographic_height",
+      "error": "拒绝返回 false，保留原值",
+      "example": "p.set_orthographic_height(value)"
+    },
+    {
+      "id": "Component.Camera.set_projection",
+      "group": "Component.Camera",
+      "name": "set_projection",
+      "params": [
+        [
+          "value",
+          "integer"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "写",
+      "environment": "Editor Play / Player",
+      "limit": "需存活目标组件",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Component.Camera.set_projection",
+      "error": "拒绝返回 false，保留原值",
+      "example": "p.set_projection(value)"
+    },
+    {
+      "id": "Component.Camera.set_vertical_fov",
+      "group": "Component.Camera",
+      "name": "set_vertical_fov",
+      "params": [
+        [
+          "value",
+          "number"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "写",
+      "environment": "Editor Play / Player",
+      "limit": "需存活目标组件",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Component.Camera.set_vertical_fov",
+      "error": "拒绝返回 false，保留原值",
+      "example": "p.set_vertical_fov(value)"
+    },
+    {
+      "id": "Component.Collider3D.entity",
+      "group": "Component.Collider3D",
+      "name": "entity",
+      "params": [],
+      "returns": "string",
+      "access": "只读字段",
+      "environment": "Editor Play / Player",
+      "limit": "需存活目标组件",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Component.Collider3D.entity",
+      "error": "宿主值仅供读取",
+      "example": "p.entity"
+    },
+    {
+      "id": "Component.Collider3D.get_shape",
+      "group": "Component.Collider3D",
+      "name": "get_shape",
+      "params": [],
+      "returns": "integer",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "需存活目标组件",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Component.Collider3D.get_shape",
+      "error": "无效句柄返回 nil、空值或哨兵",
+      "example": "p.get_shape()"
+    },
+    {
+      "id": "Component.Collider3D.is_trigger",
+      "group": "Component.Collider3D",
+      "name": "is_trigger",
+      "params": [],
+      "returns": "boolean",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "需存活目标组件",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Component.Collider3D.is_trigger",
+      "error": "无效句柄返回 nil、空值或哨兵",
+      "example": "p.is_trigger()"
+    },
+    {
+      "id": "Component.Collider3D.set_trigger",
+      "group": "Component.Collider3D",
+      "name": "set_trigger",
+      "params": [
+        [
+          "value",
+          "boolean"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "写",
+      "environment": "Editor Play / Player",
+      "limit": "需存活目标组件",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Component.Collider3D.set_trigger",
+      "error": "拒绝返回 false，保留原值",
+      "example": "p.set_trigger(value)"
+    },
+    {
+      "id": "Component.Light.entity",
+      "group": "Component.Light",
+      "name": "entity",
+      "params": [],
+      "returns": "string",
+      "access": "只读字段",
+      "environment": "Editor Play / Player",
+      "limit": "线性 RGB，锥角成对更新",
+      "since": "0.1.2",
+      "status": "推荐",
+      "preferred": "Component.Light.entity",
+      "error": "宿主值仅供读取",
+      "example": "p.entity"
+    },
+    {
+      "id": "Component.Light.get_angles",
+      "group": "Component.Light",
+      "name": "get_angles",
+      "params": [],
+      "returns": "table?",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "线性 RGB，锥角成对更新",
+      "since": "0.1.2",
+      "status": "推荐",
+      "preferred": "Component.Light.get_angles",
+      "error": "无效句柄返回 nil、空值或哨兵",
+      "example": "p.get_angles()"
+    },
+    {
+      "id": "Component.Light.get_color",
+      "group": "Component.Light",
+      "name": "get_color",
+      "params": [],
+      "returns": "RGB?",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "线性 RGB，锥角成对更新",
+      "since": "0.1.2",
+      "status": "推荐",
+      "preferred": "Component.Light.get_color",
+      "error": "无效句柄返回 nil、空值或哨兵",
+      "example": "p.get_color()"
+    },
+    {
+      "id": "Component.Light.get_enabled",
+      "group": "Component.Light",
+      "name": "get_enabled",
+      "params": [],
+      "returns": "boolean?",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "线性 RGB，锥角成对更新",
+      "since": "0.1.2",
+      "status": "推荐",
+      "preferred": "Component.Light.get_enabled",
+      "error": "无效句柄返回 nil、空值或哨兵",
+      "example": "p.get_enabled()"
+    },
+    {
+      "id": "Component.Light.get_intensity",
+      "group": "Component.Light",
+      "name": "get_intensity",
+      "params": [],
+      "returns": "number?",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "线性 RGB，锥角成对更新",
+      "since": "0.1.2",
+      "status": "推荐",
+      "preferred": "Component.Light.get_intensity",
+      "error": "无效句柄返回 nil、空值或哨兵",
+      "example": "p.get_intensity()"
+    },
+    {
+      "id": "Component.Light.get_range",
+      "group": "Component.Light",
+      "name": "get_range",
+      "params": [],
+      "returns": "number?",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "线性 RGB，锥角成对更新",
+      "since": "0.1.2",
+      "status": "推荐",
+      "preferred": "Component.Light.get_range",
+      "error": "无效句柄返回 nil、空值或哨兵",
+      "example": "p.get_range()"
+    },
+    {
+      "id": "Component.Light.get_type",
+      "group": "Component.Light",
+      "name": "get_type",
+      "params": [],
+      "returns": "integer?",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "线性 RGB，锥角成对更新",
+      "since": "0.1.2",
+      "status": "推荐",
+      "preferred": "Component.Light.get_type",
+      "error": "无效句柄返回 nil、空值或哨兵",
+      "example": "p.get_type()"
+    },
+    {
+      "id": "Component.Light.set_angles",
+      "group": "Component.Light",
+      "name": "set_angles",
+      "params": [
+        [
+          "inner",
+          "number"
+        ],
+        [
+          "outer",
+          "number"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "写",
+      "environment": "Editor Play / Player",
+      "limit": "线性 RGB，锥角成对更新",
+      "since": "0.1.2",
+      "status": "推荐",
+      "preferred": "Component.Light.set_angles",
+      "error": "拒绝返回 false，保留原值",
+      "example": "p.set_angles(inner, outer)"
+    },
+    {
+      "id": "Component.Light.set_color",
+      "group": "Component.Light",
+      "name": "set_color",
+      "params": [
+        [
+          "value",
+          "RGB"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "写",
+      "environment": "Editor Play / Player",
+      "limit": "线性 RGB，锥角成对更新",
+      "since": "0.1.2",
+      "status": "推荐",
+      "preferred": "Component.Light.set_color",
+      "error": "拒绝返回 false，保留原值",
+      "example": "p.set_color(value)"
+    },
+    {
+      "id": "Component.Light.set_enabled",
+      "group": "Component.Light",
+      "name": "set_enabled",
+      "params": [
+        [
+          "value",
+          "boolean"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "写",
+      "environment": "Editor Play / Player",
+      "limit": "线性 RGB，锥角成对更新",
+      "since": "0.1.2",
+      "status": "推荐",
+      "preferred": "Component.Light.set_enabled",
+      "error": "拒绝返回 false，保留原值",
+      "example": "p.set_enabled(value)"
+    },
+    {
+      "id": "Component.Light.set_intensity",
+      "group": "Component.Light",
+      "name": "set_intensity",
+      "params": [
+        [
+          "value",
+          "number"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "写",
+      "environment": "Editor Play / Player",
+      "limit": "线性 RGB，锥角成对更新",
+      "since": "0.1.2",
+      "status": "推荐",
+      "preferred": "Component.Light.set_intensity",
+      "error": "拒绝返回 false，保留原值",
+      "example": "p.set_intensity(value)"
+    },
+    {
+      "id": "Component.Light.set_range",
+      "group": "Component.Light",
+      "name": "set_range",
+      "params": [
+        [
+          "value",
+          "number"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "写",
+      "environment": "Editor Play / Player",
+      "limit": "线性 RGB，锥角成对更新",
+      "since": "0.1.2",
+      "status": "推荐",
+      "preferred": "Component.Light.set_range",
+      "error": "拒绝返回 false，保留原值",
+      "example": "p.set_range(value)"
+    },
+    {
+      "id": "Component.Light.set_type",
+      "group": "Component.Light",
+      "name": "set_type",
+      "params": [
+        [
+          "value",
+          "integer"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "写",
+      "environment": "Editor Play / Player",
+      "limit": "线性 RGB，锥角成对更新",
+      "since": "0.1.2",
+      "status": "推荐",
+      "preferred": "Component.Light.set_type",
+      "error": "拒绝返回 false，保留原值",
+      "example": "p.set_type(value)"
+    },
+    {
+      "id": "Component.MeshRenderer.entity",
+      "group": "Component.MeshRenderer",
+      "name": "entity",
+      "params": [],
+      "returns": "string",
+      "access": "只读字段",
+      "environment": "Editor Play / Player",
+      "limit": "槽从 1 开始，限本场景资源",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Component.MeshRenderer.entity",
+      "error": "宿主值仅供读取",
+      "example": "p.entity"
+    },
+    {
+      "id": "Component.MeshRenderer.get_material",
+      "group": "Component.MeshRenderer",
+      "name": "get_material",
+      "params": [
+        [
+          "slot",
+          "integer"
+        ]
+      ],
+      "returns": "string?",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "槽从 1 开始，限本场景资源",
+      "since": "0.1.2",
+      "status": "推荐",
+      "preferred": "Component.MeshRenderer.get_material",
+      "error": "无效句柄返回 nil、空值或哨兵",
+      "example": "p.get_material(slot)"
+    },
+    {
+      "id": "Component.MeshRenderer.get_parameter",
+      "group": "Component.MeshRenderer",
+      "name": "get_parameter",
+      "params": [
+        [
+          "slot",
+          "integer"
+        ],
+        [
+          "key",
+          "MaterialKey"
+        ]
+      ],
+      "returns": "any,boolean",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "槽从 1 开始，限本场景资源",
+      "since": "0.1.2",
+      "status": "推荐",
+      "preferred": "Component.MeshRenderer.get_parameter",
+      "error": "无效句柄返回 nil、空值或哨兵",
+      "example": "p.get_parameter(slot, key)"
+    },
+    {
+      "id": "Component.MeshRenderer.is_enabled",
+      "group": "Component.MeshRenderer",
+      "name": "is_enabled",
+      "params": [],
+      "returns": "boolean",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "槽从 1 开始，限本场景资源",
+      "since": "0.1.2",
+      "status": "推荐",
+      "preferred": "Component.MeshRenderer.is_enabled",
+      "error": "无效句柄返回 nil、空值或哨兵",
+      "example": "p.is_enabled()"
+    },
+    {
+      "id": "Component.MeshRenderer.reset_parameter",
+      "group": "Component.MeshRenderer",
+      "name": "reset_parameter",
+      "params": [
+        [
+          "slot",
+          "integer"
+        ],
+        [
+          "key",
+          "MaterialKey"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "写",
+      "environment": "Editor Play / Player",
+      "limit": "槽从 1 开始，限本场景资源",
+      "since": "0.1.2",
+      "status": "推荐",
+      "preferred": "Component.MeshRenderer.reset_parameter",
+      "error": "拒绝返回 false，保留原值",
+      "example": "p.reset_parameter(slot, key)"
+    },
+    {
+      "id": "Component.MeshRenderer.set_enabled",
+      "group": "Component.MeshRenderer",
+      "name": "set_enabled",
+      "params": [
+        [
+          "value",
+          "boolean"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "写",
+      "environment": "Editor Play / Player",
+      "limit": "槽从 1 开始，限本场景资源",
+      "since": "0.1.2",
+      "status": "推荐",
+      "preferred": "Component.MeshRenderer.set_enabled",
+      "error": "拒绝返回 false，保留原值",
+      "example": "p.set_enabled(value)"
+    },
+    {
+      "id": "Component.MeshRenderer.set_material",
+      "group": "Component.MeshRenderer",
+      "name": "set_material",
+      "params": [
+        [
+          "slot",
+          "integer"
+        ],
+        [
+          "id",
+          "string"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "写",
+      "environment": "Editor Play / Player",
+      "limit": "槽从 1 开始，限本场景资源",
+      "since": "0.1.2",
+      "status": "推荐",
+      "preferred": "Component.MeshRenderer.set_material",
+      "error": "拒绝返回 false，保留原值",
+      "example": "p.set_material(1, params.material)"
+    },
+    {
+      "id": "Component.MeshRenderer.set_parameter",
+      "group": "Component.MeshRenderer",
+      "name": "set_parameter",
+      "params": [
+        [
+          "slot",
+          "integer"
+        ],
+        [
+          "key",
+          "MaterialKey"
+        ],
+        [
+          "value",
+          "any"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "写",
+      "environment": "Editor Play / Player",
+      "limit": "槽从 1 开始，限本场景资源",
+      "since": "0.1.2",
+      "status": "推荐",
+      "preferred": "Component.MeshRenderer.set_parameter",
+      "error": "拒绝返回 false，保留原值",
+      "example": "p.set_parameter(1, \"roughness\", 0.4)"
+    },
+    {
+      "id": "Component.MeshRenderer.slot_count",
+      "group": "Component.MeshRenderer",
+      "name": "slot_count",
+      "params": [],
+      "returns": "integer",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "槽从 1 开始，限本场景资源",
+      "since": "0.1.2",
+      "status": "推荐",
+      "preferred": "Component.MeshRenderer.slot_count",
+      "error": "无效句柄返回 nil、空值或哨兵",
+      "example": "p.slot_count()"
+    },
+    {
+      "id": "Component.ProjectComponent.get",
+      "group": "Component.ProjectComponent",
+      "name": "get",
+      "params": [
+        [
+          "key",
+          "string"
+        ]
+      ],
+      "returns": "any",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "项目脚本声明的字段，实例失效后不可写",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Component.ProjectComponent.get",
+      "error": "无效句柄返回 nil、空值或哨兵",
+      "example": "p.get(key)"
+    },
+    {
+      "id": "Component.ProjectComponent.set",
+      "group": "Component.ProjectComponent",
+      "name": "set",
+      "params": [
+        [
+          "key",
+          "string"
+        ],
+        [
+          "value",
+          "any"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "写",
+      "environment": "Editor Play / Player",
+      "limit": "项目脚本声明的字段，实例失效后不可写",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Component.ProjectComponent.set",
+      "error": "拒绝返回 false，保留原值",
+      "example": "p.set(key, value)"
+    },
+    {
+      "id": "Component.RigidBody2D.entity",
+      "group": "Component.RigidBody2D",
+      "name": "entity",
+      "params": [],
+      "returns": "string",
+      "access": "只读字段",
+      "environment": "Editor Play / Player",
+      "limit": "需存活目标组件",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Component.RigidBody2D.entity",
+      "error": "宿主值仅供读取",
+      "example": "p.entity"
+    },
+    {
+      "id": "Component.RigidBody2D.get_velocity",
+      "group": "Component.RigidBody2D",
+      "name": "get_velocity",
+      "params": [],
+      "returns": "Vec3?",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "需存活目标组件",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Component.RigidBody2D.get_velocity",
+      "error": "无效句柄返回 nil、空值或哨兵",
+      "example": "p.get_velocity()"
+    },
+    {
+      "id": "Component.RigidBody2D.set_velocity",
+      "group": "Component.RigidBody2D",
+      "name": "set_velocity",
+      "params": [
+        [
+          "x",
+          "number"
+        ],
+        [
+          "y",
+          "number"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "写",
+      "environment": "Editor Play / Player",
+      "limit": "需存活目标组件",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Component.RigidBody2D.set_velocity",
+      "error": "拒绝返回 false，保留原值",
+      "example": "p.set_velocity(x, y)"
+    },
+    {
+      "id": "Component.RigidBody3D.entity",
+      "group": "Component.RigidBody3D",
+      "name": "entity",
+      "params": [],
+      "returns": "string",
+      "access": "只读字段",
+      "environment": "Editor Play / Player",
+      "limit": "需存活目标组件",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Component.RigidBody3D.entity",
+      "error": "宿主值仅供读取",
+      "example": "p.entity"
+    },
+    {
+      "id": "Component.RigidBody3D.get_velocity",
+      "group": "Component.RigidBody3D",
+      "name": "get_velocity",
+      "params": [],
+      "returns": "Vec3?",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "需存活目标组件",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Component.RigidBody3D.get_velocity",
+      "error": "无效句柄返回 nil、空值或哨兵",
+      "example": "p.get_velocity()"
+    },
+    {
+      "id": "Component.RigidBody3D.is_planar",
+      "group": "Component.RigidBody3D",
+      "name": "is_planar",
+      "params": [],
+      "returns": "boolean",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "需存活目标组件",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Component.RigidBody3D.is_planar",
+      "error": "无效句柄返回 nil、空值或哨兵",
+      "example": "p.is_planar()"
+    },
+    {
+      "id": "Component.RigidBody3D.set_velocity",
+      "group": "Component.RigidBody3D",
+      "name": "set_velocity",
+      "params": [
+        [
+          "value",
+          "Vec3"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "写",
+      "environment": "Editor Play / Player",
+      "limit": "需存活目标组件",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Component.RigidBody3D.set_velocity",
+      "error": "拒绝返回 false，保留原值",
+      "example": "p.set_velocity(value)"
+    },
+    {
+      "id": "Component.Script.entity",
+      "group": "Component.Script",
+      "name": "entity",
+      "params": [],
+      "returns": "string",
+      "access": "只读字段",
+      "environment": "Editor Play / Player",
+      "limit": "需存活目标组件",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Component.Script.entity",
+      "error": "宿主值仅供读取",
+      "example": "p.entity"
+    },
+    {
+      "id": "Component.Script.is_enabled",
+      "group": "Component.Script",
+      "name": "is_enabled",
+      "params": [],
+      "returns": "boolean",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "需存活目标组件",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Component.Script.is_enabled",
+      "error": "无效句柄返回 nil、空值或哨兵",
+      "example": "p.is_enabled()"
+    },
+    {
+      "id": "Component.Sprite.entity",
+      "group": "Component.Sprite",
+      "name": "entity",
+      "params": [],
+      "returns": "string",
+      "access": "只读字段",
+      "environment": "Editor Play / Player",
+      "limit": "材质仅槽 1，保留 Sprite 纹理",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Component.Sprite.entity",
+      "error": "宿主值仅供读取",
+      "example": "p.entity"
+    },
+    {
+      "id": "Component.Sprite.get_material",
+      "group": "Component.Sprite",
+      "name": "get_material",
+      "params": [
+        [
+          "slot",
+          "integer"
+        ]
+      ],
+      "returns": "string?",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "材质仅槽 1，保留 Sprite 纹理",
+      "since": "0.1.2",
+      "status": "推荐",
+      "preferred": "Component.Sprite.get_material",
+      "error": "无效句柄返回 nil、空值或哨兵",
+      "example": "p.get_material(slot)"
+    },
+    {
+      "id": "Component.Sprite.get_parameter",
+      "group": "Component.Sprite",
+      "name": "get_parameter",
+      "params": [
+        [
+          "slot",
+          "integer"
+        ],
+        [
+          "key",
+          "MaterialKey"
+        ]
+      ],
+      "returns": "any,boolean",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "材质仅槽 1，保留 Sprite 纹理",
+      "since": "0.1.2",
+      "status": "推荐",
+      "preferred": "Component.Sprite.get_parameter",
+      "error": "无效句柄返回 nil、空值或哨兵",
+      "example": "p.get_parameter(slot, key)"
+    },
+    {
+      "id": "Component.Sprite.get_tint",
+      "group": "Component.Sprite",
+      "name": "get_tint",
+      "params": [],
+      "returns": "RGBA?",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "材质仅槽 1，保留 Sprite 纹理",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Component.Sprite.get_tint",
+      "error": "无效句柄返回 nil、空值或哨兵",
+      "example": "p.get_tint()"
+    },
+    {
+      "id": "Component.Sprite.reset_parameter",
+      "group": "Component.Sprite",
+      "name": "reset_parameter",
+      "params": [
+        [
+          "slot",
+          "integer"
+        ],
+        [
+          "key",
+          "MaterialKey"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "写",
+      "environment": "Editor Play / Player",
+      "limit": "材质仅槽 1，保留 Sprite 纹理",
+      "since": "0.1.2",
+      "status": "推荐",
+      "preferred": "Component.Sprite.reset_parameter",
+      "error": "拒绝返回 false，保留原值",
+      "example": "p.reset_parameter(slot, key)"
+    },
+    {
+      "id": "Component.Sprite.set_material",
+      "group": "Component.Sprite",
+      "name": "set_material",
+      "params": [
+        [
+          "slot",
+          "integer"
+        ],
+        [
+          "id",
+          "string"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "写",
+      "environment": "Editor Play / Player",
+      "limit": "材质仅槽 1，保留 Sprite 纹理",
+      "since": "0.1.2",
+      "status": "推荐",
+      "preferred": "Component.Sprite.set_material",
+      "error": "拒绝返回 false，保留原值",
+      "example": "p.set_material(1, params.material)"
+    },
+    {
+      "id": "Component.Sprite.set_parameter",
+      "group": "Component.Sprite",
+      "name": "set_parameter",
+      "params": [
+        [
+          "slot",
+          "integer"
+        ],
+        [
+          "key",
+          "MaterialKey"
+        ],
+        [
+          "value",
+          "any"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "写",
+      "environment": "Editor Play / Player",
+      "limit": "材质仅槽 1，保留 Sprite 纹理",
+      "since": "0.1.2",
+      "status": "推荐",
+      "preferred": "Component.Sprite.set_parameter",
+      "error": "拒绝返回 false，保留原值",
+      "example": "p.set_parameter(1, \"roughness\", 0.4)"
+    },
+    {
+      "id": "Component.Sprite.set_tint",
+      "group": "Component.Sprite",
+      "name": "set_tint",
+      "params": [
+        [
+          "r",
+          "number"
+        ],
+        [
+          "g",
+          "number"
+        ],
+        [
+          "b",
+          "number"
+        ],
+        [
+          "a",
+          "number"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "写",
+      "environment": "Editor Play / Player",
+      "limit": "材质仅槽 1，保留 Sprite 纹理",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Component.Sprite.set_tint",
+      "error": "拒绝返回 false，保留原值",
+      "example": "p.set_tint(r, g, b, a)"
+    },
+    {
+      "id": "Component.Sprite.slot_count",
+      "group": "Component.Sprite",
+      "name": "slot_count",
+      "params": [],
+      "returns": "integer",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "材质仅槽 1，保留 Sprite 纹理",
+      "since": "0.1.2",
+      "status": "推荐",
+      "preferred": "Component.Sprite.slot_count",
+      "error": "无效句柄返回 nil、空值或哨兵",
+      "example": "p.slot_count()"
+    },
+    {
+      "id": "Component.Transform.entity",
+      "group": "Component.Transform",
+      "name": "entity",
+      "params": [],
+      "returns": "string",
+      "access": "只读字段",
+      "environment": "Editor Play / Player",
+      "limit": "需存活目标组件",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Component.Transform.entity",
+      "error": "宿主值仅供读取",
+      "example": "p.entity"
+    },
+    {
+      "id": "Component.Transform.get_local_euler",
+      "group": "Component.Transform",
+      "name": "get_local_euler",
+      "params": [],
+      "returns": "Vec3?",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "需存活目标组件",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Component.Transform.get_local_euler",
+      "error": "无效句柄返回 nil、空值或哨兵",
+      "example": "p.get_local_euler()"
+    },
+    {
+      "id": "Component.Transform.get_local_position",
+      "group": "Component.Transform",
+      "name": "get_local_position",
+      "params": [],
+      "returns": "Vec3?",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "需存活目标组件",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Component.Transform.get_local_position",
+      "error": "无效句柄返回 nil、空值或哨兵",
+      "example": "p.get_local_position()"
+    },
+    {
+      "id": "Component.Transform.get_local_rotation",
+      "group": "Component.Transform",
+      "name": "get_local_rotation",
+      "params": [],
+      "returns": "Quaternion?",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "需存活目标组件",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Component.Transform.get_local_rotation",
+      "error": "无效句柄返回 nil、空值或哨兵",
+      "example": "p.get_local_rotation()"
+    },
+    {
+      "id": "Component.Transform.get_local_scale",
+      "group": "Component.Transform",
+      "name": "get_local_scale",
+      "params": [],
+      "returns": "Vec3?",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "需存活目标组件",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Component.Transform.get_local_scale",
+      "error": "无效句柄返回 nil、空值或哨兵",
+      "example": "p.get_local_scale()"
+    },
+    {
+      "id": "Component.Transform.get_world_euler",
+      "group": "Component.Transform",
+      "name": "get_world_euler",
+      "params": [],
+      "returns": "Vec3?",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "需存活目标组件",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Component.Transform.get_world_euler",
+      "error": "无效句柄返回 nil、空值或哨兵",
+      "example": "p.get_world_euler()"
+    },
+    {
+      "id": "Component.Transform.get_world_position",
+      "group": "Component.Transform",
+      "name": "get_world_position",
+      "params": [],
+      "returns": "Vec3?",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "需存活目标组件",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Component.Transform.get_world_position",
+      "error": "无效句柄返回 nil、空值或哨兵",
+      "example": "p.get_world_position()"
+    },
+    {
+      "id": "Component.Transform.get_world_rotation",
+      "group": "Component.Transform",
+      "name": "get_world_rotation",
+      "params": [],
+      "returns": "Quaternion?",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "需存活目标组件",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Component.Transform.get_world_rotation",
+      "error": "无效句柄返回 nil、空值或哨兵",
+      "example": "p.get_world_rotation()"
+    },
+    {
+      "id": "Component.Transform.get_world_scale",
+      "group": "Component.Transform",
+      "name": "get_world_scale",
+      "params": [],
+      "returns": "Vec3?",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "需存活目标组件",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Component.Transform.get_world_scale",
+      "error": "无效句柄返回 nil、空值或哨兵",
+      "example": "p.get_world_scale()"
+    },
+    {
+      "id": "Component.Transform.set_local_euler",
+      "group": "Component.Transform",
+      "name": "set_local_euler",
+      "params": [
+        [
+          "value",
+          "Vec3"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "写",
+      "environment": "Editor Play / Player",
+      "limit": "需存活目标组件",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Component.Transform.set_local_euler",
+      "error": "拒绝返回 false，保留原值",
+      "example": "p.set_local_euler(value)"
+    },
+    {
+      "id": "Component.Transform.set_local_position",
+      "group": "Component.Transform",
+      "name": "set_local_position",
+      "params": [
+        [
+          "value",
+          "Vec3"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "写",
+      "environment": "Editor Play / Player",
+      "limit": "需存活目标组件",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Component.Transform.set_local_position",
+      "error": "拒绝返回 false，保留原值",
+      "example": "p.set_local_position(value)"
+    },
+    {
+      "id": "Component.Transform.set_local_rotation",
+      "group": "Component.Transform",
+      "name": "set_local_rotation",
+      "params": [
+        [
+          "value",
+          "Quaternion"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "写",
+      "environment": "Editor Play / Player",
+      "limit": "需存活目标组件",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Component.Transform.set_local_rotation",
+      "error": "拒绝返回 false，保留原值",
+      "example": "p.set_local_rotation(value)"
+    },
+    {
+      "id": "Component.Transform.set_local_scale",
+      "group": "Component.Transform",
+      "name": "set_local_scale",
+      "params": [
+        [
+          "value",
+          "Vec3"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "写",
+      "environment": "Editor Play / Player",
+      "limit": "需存活目标组件",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Component.Transform.set_local_scale",
+      "error": "拒绝返回 false，保留原值",
+      "example": "p.set_local_scale(value)"
+    },
+    {
+      "id": "Component.Transform.set_world_euler",
+      "group": "Component.Transform",
+      "name": "set_world_euler",
+      "params": [
+        [
+          "value",
+          "Vec3"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "写",
+      "environment": "Editor Play / Player",
+      "limit": "需存活目标组件",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Component.Transform.set_world_euler",
+      "error": "拒绝返回 false，保留原值",
+      "example": "p.set_world_euler(value)"
+    },
+    {
+      "id": "Component.Transform.set_world_position",
+      "group": "Component.Transform",
+      "name": "set_world_position",
+      "params": [
+        [
+          "value",
+          "Vec3"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "写",
+      "environment": "Editor Play / Player",
+      "limit": "需存活目标组件",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Component.Transform.set_world_position",
+      "error": "拒绝返回 false，保留原值",
+      "example": "p.set_world_position(value)"
+    },
+    {
+      "id": "Component.Transform.set_world_rotation",
+      "group": "Component.Transform",
+      "name": "set_world_rotation",
+      "params": [
+        [
+          "value",
+          "Quaternion"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "写",
+      "environment": "Editor Play / Player",
+      "limit": "需存活目标组件",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Component.Transform.set_world_rotation",
+      "error": "拒绝返回 false，保留原值",
+      "example": "p.set_world_rotation(value)"
+    },
+    {
+      "id": "Component.Transform.set_world_scale",
+      "group": "Component.Transform",
+      "name": "set_world_scale",
+      "params": [
+        [
+          "value",
+          "Vec3"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "写",
+      "environment": "Editor Play / Player",
+      "limit": "需存活目标组件",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Component.Transform.set_world_scale",
+      "error": "拒绝返回 false，保留原值",
+      "example": "p.set_world_scale(value)"
+    },
+    {
+      "id": "Entity.alive",
+      "group": "Entity",
+      "name": "alive",
+      "params": [
+        [
+          "id",
+          "string?"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "实体脚本沙箱",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Entity.alive",
+      "error": "参数错误抛出 Lua 错误",
+      "example": "Entity.alive(id)"
+    },
+    {
+      "id": "Entity.destroy",
+      "group": "Entity",
+      "name": "destroy",
+      "params": [
+        [
+          "target",
+          "string"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "行为",
+      "environment": "Editor Play / Player",
+      "limit": "实体脚本沙箱",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Entity.destroy",
+      "error": "拒绝返回 false",
+      "example": "Entity.destroy(target)"
+    },
+    {
+      "id": "Entity.get_component",
+      "group": "Entity",
+      "name": "get_component",
+      "params": [
+        [
+          "id",
+          "string"
+        ],
+        [
+          "name",
+          "string"
+        ],
+        [
+          "instance",
+          "string?"
+        ]
+      ],
+      "returns": "table?",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "实体脚本沙箱",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Entity.get_component",
+      "error": "目标或组件不可用返回 nil",
+      "example": "Entity.get_component(id, name, instance)"
+    },
+    {
+      "id": "Entity.has_component",
+      "group": "Entity",
+      "name": "has_component",
+      "params": [
+        [
+          "nameOrId",
+          "string"
+        ],
+        [
+          "name",
+          "string?"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "实体脚本沙箱",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Entity.has_component",
+      "error": "参数错误抛出 Lua 错误",
+      "example": "Entity.has_component(nameOrId, name)"
+    },
+    {
+      "id": "Entity.id",
+      "group": "Entity",
+      "name": "id",
+      "params": [],
+      "returns": "string",
+      "access": "只读字段",
+      "environment": "Editor Play / Player",
+      "limit": "实体脚本沙箱",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Entity.id",
+      "error": "宿主值仅供读取",
+      "example": "Entity.id"
+    },
+    {
+      "id": "Entity.name",
+      "group": "Entity",
+      "name": "name",
+      "params": [
+        [
+          "id",
+          "string?"
+        ]
+      ],
+      "returns": "string",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "实体脚本沙箱",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Entity.name",
+      "error": "参数错误抛出 Lua 错误",
+      "example": "Entity.name(id)"
+    },
+    {
+      "id": "Entity.send",
+      "group": "Entity",
+      "name": "send",
+      "params": [
+        [
+          "target",
+          "string"
+        ],
+        [
+          "name",
+          "string"
+        ],
+        [
+          "data",
+          "table?"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "行为",
+      "environment": "Editor Play / Player",
+      "limit": "实体脚本沙箱",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Entity.send",
+      "error": "拒绝返回 false",
+      "example": "Entity.send(target, name, data)"
+    },
+    {
+      "id": "Events.publish",
+      "group": "Events",
+      "name": "publish",
+      "params": [
+        [
+          "name",
+          "string"
+        ],
+        [
+          "data",
+          "table?"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "行为",
+      "environment": "Editor Play / Player",
+      "limit": "实体脚本沙箱",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Events.publish",
+      "error": "拒绝返回 false",
+      "example": "Events.publish(name, data)"
+    },
+    {
+      "id": "Events.subscribe",
+      "group": "Events",
+      "name": "subscribe",
+      "params": [
+        [
+          "name",
+          "string"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "行为",
+      "environment": "Editor Play / Player",
+      "limit": "实体脚本沙箱",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Events.subscribe",
+      "error": "拒绝返回 false",
+      "example": "Events.subscribe(name)"
+    },
+    {
+      "id": "Events.unsubscribe",
+      "group": "Events",
+      "name": "unsubscribe",
+      "params": [
+        [
+          "name",
+          "string"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "行为",
+      "environment": "Editor Play / Player",
+      "limit": "实体脚本沙箱",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Events.unsubscribe",
+      "error": "拒绝返回 false",
+      "example": "Events.unsubscribe(name)"
+    },
+    {
+      "id": "Game.is_paused",
+      "group": "Game",
+      "name": "is_paused",
+      "params": [],
+      "returns": "boolean",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "实体脚本沙箱",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Game.is_paused",
+      "error": "参数错误抛出 Lua 错误",
+      "example": "Game.is_paused()"
+    },
+    {
+      "id": "Game.pause",
+      "group": "Game",
+      "name": "pause",
+      "params": [
+        [
+          "paused",
+          "boolean"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "行为",
+      "environment": "Editor Play / Player",
+      "limit": "实体脚本沙箱",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Game.pause",
+      "error": "拒绝返回 false",
+      "example": "Game.pause(paused)"
+    },
+    {
+      "id": "Input.get_axis",
+      "group": "Input",
+      "name": "get_axis",
+      "params": [
+        [
+          "name",
+          "string"
+        ]
+      ],
+      "returns": "number",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "实体脚本沙箱",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Input.get_axis",
+      "error": "参数错误抛出 Lua 错误",
+      "example": "Input.get_axis(name)"
+    },
+    {
+      "id": "Input.is_action_down",
+      "group": "Input",
+      "name": "is_action_down",
+      "params": [
+        [
+          "name",
+          "string"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "实体脚本沙箱",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Input.is_action_down",
+      "error": "参数错误抛出 Lua 错误",
+      "example": "Input.is_action_down(name)"
+    },
+    {
+      "id": "Input.is_key_down",
+      "group": "Input",
+      "name": "is_key_down",
+      "params": [
+        [
+          "name",
+          "string"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "实体脚本沙箱",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Input.is_key_down",
+      "error": "参数错误抛出 Lua 错误",
+      "example": "Input.is_key_down(name)"
+    },
+    {
+      "id": "Input.is_mouse_button_down",
+      "group": "Input",
+      "name": "is_mouse_button_down",
+      "params": [
+        [
+          "name",
+          "string"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "实体脚本沙箱",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Input.is_mouse_button_down",
+      "error": "参数错误抛出 Lua 错误",
+      "example": "Input.is_mouse_button_down(name)"
+    },
+    {
+      "id": "Input.mouse_delta",
+      "group": "Input",
+      "name": "mouse_delta",
+      "params": [],
+      "returns": "number,number",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "实体脚本沙箱",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Input.mouse_delta",
+      "error": "参数错误抛出 Lua 错误",
+      "example": "Input.mouse_delta()"
+    },
+    {
+      "id": "Input.mouse_position",
+      "group": "Input",
+      "name": "mouse_position",
+      "params": [],
+      "returns": "number,number",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "实体脚本沙箱",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Input.mouse_position",
+      "error": "参数错误抛出 Lua 错误",
+      "example": "Input.mouse_position()"
+    },
+    {
+      "id": "Input.mouse_wheel",
+      "group": "Input",
+      "name": "mouse_wheel",
+      "params": [],
+      "returns": "number,number",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "实体脚本沙箱",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Input.mouse_wheel",
+      "error": "参数错误抛出 Lua 错误",
+      "example": "Input.mouse_wheel()"
+    },
+    {
+      "id": "Input.was_action_pressed",
+      "group": "Input",
+      "name": "was_action_pressed",
+      "params": [
+        [
+          "name",
+          "string"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "实体脚本沙箱",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Input.was_action_pressed",
+      "error": "参数错误抛出 Lua 错误",
+      "example": "Input.was_action_pressed(name)"
+    },
+    {
+      "id": "Input.was_action_released",
+      "group": "Input",
+      "name": "was_action_released",
+      "params": [
+        [
+          "name",
+          "string"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "实体脚本沙箱",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Input.was_action_released",
+      "error": "参数错误抛出 Lua 错误",
+      "example": "Input.was_action_released(name)"
+    },
+    {
+      "id": "Input.was_key_pressed",
+      "group": "Input",
+      "name": "was_key_pressed",
+      "params": [
+        [
+          "name",
+          "string"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "实体脚本沙箱",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Input.was_key_pressed",
+      "error": "参数错误抛出 Lua 错误",
+      "example": "Input.was_key_pressed(name)"
+    },
+    {
+      "id": "Input.was_key_released",
+      "group": "Input",
+      "name": "was_key_released",
+      "params": [
+        [
+          "name",
+          "string"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "实体脚本沙箱",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Input.was_key_released",
+      "error": "参数错误抛出 Lua 错误",
+      "example": "Input.was_key_released(name)"
+    },
+    {
+      "id": "Input.was_mouse_button_pressed",
+      "group": "Input",
+      "name": "was_mouse_button_pressed",
+      "params": [
+        [
+          "name",
+          "string"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "实体脚本沙箱",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Input.was_mouse_button_pressed",
+      "error": "参数错误抛出 Lua 错误",
+      "example": "Input.was_mouse_button_pressed(name)"
+    },
+    {
+      "id": "Input.was_mouse_button_released",
+      "group": "Input",
+      "name": "was_mouse_button_released",
+      "params": [
+        [
+          "name",
+          "string"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "实体脚本沙箱",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Input.was_mouse_button_released",
+      "error": "参数错误抛出 Lua 错误",
+      "example": "Input.was_mouse_button_released(name)"
+    },
+    {
+      "id": "Physics.overlap_point_world",
+      "group": "Physics",
+      "name": "overlap_point_world",
+      "params": [
+        [
+          "world",
+          "string"
+        ],
+        [
+          "point",
+          "Vec3"
+        ],
+        [
+          "filter",
+          "table?"
+        ]
+      ],
+      "returns": "table",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "XY / 速度仅 Box2D，world 指定 Box2D 或 Jolt",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Physics.overlap_point_world",
+      "error": "参数错误抛出 Lua 错误",
+      "example": "Physics.overlap_point_world(world, point, filter)"
+    },
+    {
+      "id": "Physics.raycast_world",
+      "group": "Physics",
+      "name": "raycast_world",
+      "params": [
+        [
+          "world",
+          "string"
+        ],
+        [
+          "origin",
+          "Vec3"
+        ],
+        [
+          "delta",
+          "Vec3"
+        ],
+        [
+          "filter",
+          "table?"
+        ]
+      ],
+      "returns": "table",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "XY / 速度仅 Box2D，world 指定 Box2D 或 Jolt",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Physics.raycast_world",
+      "error": "参数错误抛出 Lua 错误",
+      "example": "Physics.raycast_world(world, origin, delta, filter)"
+    },
+    {
+      "id": "Physics2D.capabilities",
+      "group": "Physics2D",
+      "name": "capabilities",
+      "params": [],
+      "returns": "table",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "Box2D 或平面 Jolt",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Physics2D.capabilities",
+      "error": "参数、后端或上下文不符抛出 Lua 错误",
+      "example": "Physics2D.capabilities()"
+    },
+    {
+      "id": "Physics2D.get_backend",
+      "group": "Physics2D",
+      "name": "get_backend",
+      "params": [],
+      "returns": "string",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "Box2D 或平面 Jolt",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Physics2D.get_backend",
+      "error": "参数、后端或上下文不符抛出 Lua 错误",
+      "example": "Physics2D.get_backend()"
+    },
+    {
+      "id": "Physics2D.get_body_type",
+      "group": "Physics2D",
+      "name": "get_body_type",
+      "params": [],
+      "returns": "integer",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "Box2D 或平面 Jolt",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Physics2D.get_body_type",
+      "error": "参数、后端或上下文不符抛出 Lua 错误",
+      "example": "Physics2D.get_body_type()"
+    },
+    {
+      "id": "Physics2D.get_filter",
+      "group": "Physics2D",
+      "name": "get_filter",
+      "params": [],
+      "returns": "integer,integer",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "Box2D 或平面 Jolt",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Physics2D.get_filter",
+      "error": "参数、后端或上下文不符抛出 Lua 错误",
+      "example": "Physics2D.get_filter()"
+    },
+    {
+      "id": "Physics2D.get_gravity_scale",
+      "group": "Physics2D",
+      "name": "get_gravity_scale",
+      "params": [],
+      "returns": "number",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "Box2D 或平面 Jolt",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Physics2D.get_gravity_scale",
+      "error": "参数、后端或上下文不符抛出 Lua 错误",
+      "example": "Physics2D.get_gravity_scale()"
+    },
+    {
+      "id": "Physics2D.get_velocity",
+      "group": "Physics2D",
+      "name": "get_velocity",
+      "params": [],
+      "returns": "number,number",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "Box2D 或平面 Jolt",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Physics2D.get_velocity",
+      "error": "参数、后端或上下文不符抛出 Lua 错误",
+      "example": "Physics2D.get_velocity()"
+    },
+    {
+      "id": "Physics2D.is_sensor",
+      "group": "Physics2D",
+      "name": "is_sensor",
+      "params": [],
+      "returns": "boolean",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "Box2D 或平面 Jolt",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Physics2D.is_sensor",
+      "error": "参数、后端或上下文不符抛出 Lua 错误",
+      "example": "Physics2D.is_sensor()"
+    },
+    {
+      "id": "Physics2D.overlap_point_xy",
+      "group": "Physics2D",
+      "name": "overlap_point_xy",
+      "params": [
+        [
+          "x",
+          "number"
+        ],
+        [
+          "y",
+          "number"
+        ],
+        [
+          "filter",
+          "table?"
+        ]
+      ],
+      "returns": "table",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "Box2D 或平面 Jolt",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Physics2D.overlap_point_xy",
+      "error": "参数、后端或上下文不符抛出 Lua 错误",
+      "example": "Physics2D.overlap_point_xy(x, y, filter)"
+    },
+    {
+      "id": "Physics2D.raycast_xy",
+      "group": "Physics2D",
+      "name": "raycast_xy",
+      "params": [
+        [
+          "x",
+          "number"
+        ],
+        [
+          "y",
+          "number"
+        ],
+        [
+          "dx",
+          "number"
+        ],
+        [
+          "dy",
+          "number"
+        ],
+        [
+          "filter",
+          "table?"
+        ]
+      ],
+      "returns": "table",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "Box2D 或平面 Jolt",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Physics2D.raycast_xy",
+      "error": "参数、后端或上下文不符抛出 Lua 错误",
+      "example": "Physics2D.raycast_xy(x, y, dx, dy, filter)"
+    },
+    {
+      "id": "Physics2D.require_capability",
+      "group": "Physics2D",
+      "name": "require_capability",
+      "params": [
+        [
+          "capability",
+          "string"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "Box2D 或平面 Jolt",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Physics2D.require_capability",
+      "error": "参数、后端或上下文不符抛出 Lua 错误",
+      "example": "Physics2D.require_capability(capability)"
+    },
+    {
+      "id": "Physics2D.set_body_type",
+      "group": "Physics2D",
+      "name": "set_body_type",
+      "params": [
+        [
+          "value",
+          "integer"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "写",
+      "environment": "Editor Play / Player",
+      "limit": "Box2D 或平面 Jolt",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Physics2D.set_body_type",
+      "error": "参数、后端或上下文不符抛出 Lua 错误",
+      "example": "Physics2D.set_body_type(value)"
+    },
+    {
+      "id": "Physics2D.set_filter",
+      "group": "Physics2D",
+      "name": "set_filter",
+      "params": [
+        [
+          "category",
+          "integer"
+        ],
+        [
+          "mask",
+          "integer"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "写",
+      "environment": "Editor Play / Player",
+      "limit": "Box2D 或平面 Jolt",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Physics2D.set_filter",
+      "error": "参数、后端或上下文不符抛出 Lua 错误",
+      "example": "Physics2D.set_filter(category, mask)"
+    },
+    {
+      "id": "Physics2D.set_gravity_scale",
+      "group": "Physics2D",
+      "name": "set_gravity_scale",
+      "params": [
+        [
+          "value",
+          "number"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "写",
+      "environment": "Editor Play / Player",
+      "limit": "Box2D 或平面 Jolt",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Physics2D.set_gravity_scale",
+      "error": "参数、后端或上下文不符抛出 Lua 错误",
+      "example": "Physics2D.set_gravity_scale(value)"
+    },
+    {
+      "id": "Physics2D.set_sensor",
+      "group": "Physics2D",
+      "name": "set_sensor",
+      "params": [
+        [
+          "value",
+          "boolean"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "写",
+      "environment": "Editor Play / Player",
+      "limit": "Box2D 或平面 Jolt",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Physics2D.set_sensor",
+      "error": "参数、后端或上下文不符抛出 Lua 错误",
+      "example": "Physics2D.set_sensor(value)"
+    },
+    {
+      "id": "Physics2D.set_velocity",
+      "group": "Physics2D",
+      "name": "set_velocity",
+      "params": [
+        [
+          "x",
+          "number"
+        ],
+        [
+          "y",
+          "number"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "写",
+      "environment": "Editor Play / Player",
+      "limit": "Box2D 或平面 Jolt",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Physics2D.set_velocity",
+      "error": "参数、后端或上下文不符抛出 Lua 错误",
+      "example": "Physics2D.set_velocity(x, y)"
+    },
+    {
+      "id": "Physics3D.capabilities",
+      "group": "Physics3D",
+      "name": "capabilities",
+      "params": [],
+      "returns": "table",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "仅 Jolt",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Physics3D.capabilities",
+      "error": "参数、后端或上下文不符抛出 Lua 错误",
+      "example": "Physics3D.capabilities()"
+    },
+    {
+      "id": "Physics3D.get_body_type",
+      "group": "Physics3D",
+      "name": "get_body_type",
+      "params": [],
+      "returns": "integer",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "仅 Jolt",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Physics3D.get_body_type",
+      "error": "参数、后端或上下文不符抛出 Lua 错误",
+      "example": "Physics3D.get_body_type()"
+    },
+    {
+      "id": "Physics3D.get_filter",
+      "group": "Physics3D",
+      "name": "get_filter",
+      "params": [],
+      "returns": "integer,integer",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "仅 Jolt",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Physics3D.get_filter",
+      "error": "参数、后端或上下文不符抛出 Lua 错误",
+      "example": "Physics3D.get_filter()"
+    },
+    {
+      "id": "Physics3D.get_gravity_scale",
+      "group": "Physics3D",
+      "name": "get_gravity_scale",
+      "params": [],
+      "returns": "number",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "仅 Jolt",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Physics3D.get_gravity_scale",
+      "error": "参数、后端或上下文不符抛出 Lua 错误",
+      "example": "Physics3D.get_gravity_scale()"
+    },
+    {
+      "id": "Physics3D.get_velocity",
+      "group": "Physics3D",
+      "name": "get_velocity",
+      "params": [],
+      "returns": "Vec3",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "仅 Jolt",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Physics3D.get_velocity",
+      "error": "参数、后端或上下文不符抛出 Lua 错误",
+      "example": "Physics3D.get_velocity()"
+    },
+    {
+      "id": "Physics3D.is_sensor",
+      "group": "Physics3D",
+      "name": "is_sensor",
+      "params": [],
+      "returns": "boolean",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "仅 Jolt",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Physics3D.is_sensor",
+      "error": "参数、后端或上下文不符抛出 Lua 错误",
+      "example": "Physics3D.is_sensor()"
+    },
+    {
+      "id": "Physics3D.overlap_point",
+      "group": "Physics3D",
+      "name": "overlap_point",
+      "params": [
+        [
+          "point",
+          "Vec3"
+        ],
+        [
+          "filter",
+          "table?"
+        ]
+      ],
+      "returns": "table",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "仅 Jolt",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Physics3D.overlap_point",
+      "error": "参数、后端或上下文不符抛出 Lua 错误",
+      "example": "Physics3D.overlap_point(point, filter)"
+    },
+    {
+      "id": "Physics3D.raycast",
+      "group": "Physics3D",
+      "name": "raycast",
+      "params": [
+        [
+          "origin",
+          "Vec3"
+        ],
+        [
+          "delta",
+          "Vec3"
+        ],
+        [
+          "filter",
+          "table?"
+        ]
+      ],
+      "returns": "table",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "仅 Jolt",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Physics3D.raycast",
+      "error": "参数、后端或上下文不符抛出 Lua 错误",
+      "example": "Physics3D.raycast(origin, delta, filter)"
+    },
+    {
+      "id": "Physics3D.set_body_type",
+      "group": "Physics3D",
+      "name": "set_body_type",
+      "params": [
+        [
+          "value",
+          "integer"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "写",
+      "environment": "Editor Play / Player",
+      "limit": "仅 Jolt",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Physics3D.set_body_type",
+      "error": "参数、后端或上下文不符抛出 Lua 错误",
+      "example": "Physics3D.set_body_type(value)"
+    },
+    {
+      "id": "Physics3D.set_filter",
+      "group": "Physics3D",
+      "name": "set_filter",
+      "params": [
+        [
+          "category",
+          "integer"
+        ],
+        [
+          "mask",
+          "integer"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "写",
+      "environment": "Editor Play / Player",
+      "limit": "仅 Jolt",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Physics3D.set_filter",
+      "error": "参数、后端或上下文不符抛出 Lua 错误",
+      "example": "Physics3D.set_filter(category, mask)"
+    },
+    {
+      "id": "Physics3D.set_gravity_scale",
+      "group": "Physics3D",
+      "name": "set_gravity_scale",
+      "params": [
+        [
+          "value",
+          "number"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "写",
+      "environment": "Editor Play / Player",
+      "limit": "仅 Jolt",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Physics3D.set_gravity_scale",
+      "error": "参数、后端或上下文不符抛出 Lua 错误",
+      "example": "Physics3D.set_gravity_scale(value)"
+    },
+    {
+      "id": "Physics3D.set_sensor",
+      "group": "Physics3D",
+      "name": "set_sensor",
+      "params": [
+        [
+          "value",
+          "boolean"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "写",
+      "environment": "Editor Play / Player",
+      "limit": "仅 Jolt",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Physics3D.set_sensor",
+      "error": "参数、后端或上下文不符抛出 Lua 错误",
+      "example": "Physics3D.set_sensor(value)"
+    },
+    {
+      "id": "Physics3D.set_velocity",
+      "group": "Physics3D",
+      "name": "set_velocity",
+      "params": [
+        [
+          "velocity",
+          "Vec3"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "写",
+      "environment": "Editor Play / Player",
+      "limit": "仅 Jolt",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Physics3D.set_velocity",
+      "error": "参数、后端或上下文不符抛出 Lua 错误",
+      "example": "Physics3D.set_velocity(velocity)"
+    },
+    {
+      "id": "Prefab.spawn",
+      "group": "Prefab",
+      "name": "spawn",
+      "params": [
+        [
+          "id",
+          "string"
+        ],
+        [
+          "x",
+          "number"
+        ],
+        [
+          "y",
+          "number"
+        ]
+      ],
+      "returns": "string",
+      "access": "行为",
+      "environment": "Editor Play / Player",
+      "limit": "项目预制体，延迟生成",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Prefab.spawn",
+      "error": "拒绝返回空串",
+      "example": "Prefab.spawn(id, x, y)"
+    },
+    {
+      "id": "Replay.external",
+      "group": "Replay",
+      "name": "external",
+      "params": [
+        [
+          "key",
+          "string"
+        ]
+      ],
+      "returns": "string?",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "仅录制或回放，需宿主 external 数据",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Replay.external",
+      "error": "不可用返回 nil",
+      "example": "Replay.external(key)"
+    },
+    {
+      "id": "Save.exists",
+      "group": "Save",
+      "name": "exists",
+      "params": [
+        [
+          "slot",
+          "string"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "项目存档服务",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Save.exists",
+      "error": "参数错误抛出 Lua 错误",
+      "example": "Save.exists(slot)"
+    },
+    {
+      "id": "Save.load",
+      "group": "Save",
+      "name": "load",
+      "params": [
+        [
+          "slot",
+          "string"
+        ]
+      ],
+      "returns": "table?,string",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "项目存档服务",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Save.load",
+      "error": "失败见第二返回值",
+      "example": "Save.load(slot)"
+    },
+    {
+      "id": "Save.write",
+      "group": "Save",
+      "name": "write",
+      "params": [
+        [
+          "slot",
+          "string"
+        ],
+        [
+          "values",
+          "table"
+        ]
+      ],
+      "returns": "boolean,string",
+      "access": "行为",
+      "environment": "Editor Play / Player",
+      "limit": "项目存档服务",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Save.write",
+      "error": "拒绝返回 false",
+      "example": "Save.write(slot, values)"
+    },
+    {
+      "id": "Scene.emit_system_event",
+      "group": "Scene",
+      "name": "emit_system_event",
+      "params": [
+        [
+          "topic",
+          "string"
+        ],
+        [
+          "payload",
+          "string"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "行为",
+      "environment": "Editor Play / Player",
+      "limit": "实体脚本沙箱",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Scene.emit_system_event",
+      "error": "拒绝返回 false",
+      "example": "Scene.emit_system_event(topic, payload)"
+    },
+    {
+      "id": "Scene.load",
+      "group": "Scene",
+      "name": "load",
+      "params": [
+        [
+          "id",
+          "string"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "行为",
+      "environment": "Editor Play / Player",
+      "limit": "实体脚本沙箱",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Scene.load",
+      "error": "拒绝返回 false",
+      "example": "Scene.load(id)"
+    },
+    {
+      "id": "Scene.environment.get_ambient_color",
+      "group": "Scene.environment",
+      "name": "get_ambient_color",
+      "params": [],
+      "returns": "RGB",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "运行场景，纹理 ID 只读",
+      "since": "0.1.2",
+      "status": "推荐",
+      "preferred": "Scene.environment.get_ambient_color",
+      "error": "失效场景抛错",
+      "example": "Scene.environment.get_ambient_color()"
+    },
+    {
+      "id": "Scene.environment.get_ambient_intensity",
+      "group": "Scene.environment",
+      "name": "get_ambient_intensity",
+      "params": [],
+      "returns": "number",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "运行场景，纹理 ID 只读",
+      "since": "0.1.2",
+      "status": "推荐",
+      "preferred": "Scene.environment.get_ambient_intensity",
+      "error": "失效场景抛错",
+      "example": "Scene.environment.get_ambient_intensity()"
+    },
+    {
+      "id": "Scene.environment.get_background_color",
+      "group": "Scene.environment",
+      "name": "get_background_color",
+      "params": [],
+      "returns": "RGB",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "运行场景，纹理 ID 只读",
+      "since": "0.1.2",
+      "status": "推荐",
+      "preferred": "Scene.environment.get_background_color",
+      "error": "失效场景抛错",
+      "example": "Scene.environment.get_background_color()"
+    },
+    {
+      "id": "Scene.environment.get_exposure_ev",
+      "group": "Scene.environment",
+      "name": "get_exposure_ev",
+      "params": [],
+      "returns": "number",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "运行场景，纹理 ID 只读",
+      "since": "0.1.2",
+      "status": "推荐",
+      "preferred": "Scene.environment.get_exposure_ev",
+      "error": "失效场景抛错",
+      "example": "Scene.environment.get_exposure_ev()"
+    },
+    {
+      "id": "Scene.environment.get_ibl_intensity",
+      "group": "Scene.environment",
+      "name": "get_ibl_intensity",
+      "params": [],
+      "returns": "number",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "运行场景，纹理 ID 只读",
+      "since": "0.1.2",
+      "status": "推荐",
+      "preferred": "Scene.environment.get_ibl_intensity",
+      "error": "失效场景抛错",
+      "example": "Scene.environment.get_ibl_intensity()"
+    },
+    {
+      "id": "Scene.environment.get_ibl_rotation",
+      "group": "Scene.environment",
+      "name": "get_ibl_rotation",
+      "params": [],
+      "returns": "number",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "运行场景，纹理 ID 只读",
+      "since": "0.1.2",
+      "status": "推荐",
+      "preferred": "Scene.environment.get_ibl_rotation",
+      "error": "失效场景抛错",
+      "example": "Scene.environment.get_ibl_rotation()"
+    },
+    {
+      "id": "Scene.environment.get_ibl_sync",
+      "group": "Scene.environment",
+      "name": "get_ibl_sync",
+      "params": [],
+      "returns": "boolean",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "运行场景，纹理 ID 只读",
+      "since": "0.1.2",
+      "status": "推荐",
+      "preferred": "Scene.environment.get_ibl_sync",
+      "error": "失效场景抛错",
+      "example": "Scene.environment.get_ibl_sync()"
+    },
+    {
+      "id": "Scene.environment.get_ibl_texture",
+      "group": "Scene.environment",
+      "name": "get_ibl_texture",
+      "params": [],
+      "returns": "string",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "运行场景，纹理 ID 只读",
+      "since": "0.1.2",
+      "status": "推荐",
+      "preferred": "Scene.environment.get_ibl_texture",
+      "error": "失效场景抛错",
+      "example": "Scene.environment.get_ibl_texture()"
+    },
+    {
+      "id": "Scene.environment.get_shadow_bias",
+      "group": "Scene.environment",
+      "name": "get_shadow_bias",
+      "params": [],
+      "returns": "number",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "运行场景，纹理 ID 只读",
+      "since": "0.1.2",
+      "status": "推荐",
+      "preferred": "Scene.environment.get_shadow_bias",
+      "error": "失效场景抛错",
+      "example": "Scene.environment.get_shadow_bias()"
+    },
+    {
+      "id": "Scene.environment.get_shadow_distance",
+      "group": "Scene.environment",
+      "name": "get_shadow_distance",
+      "params": [],
+      "returns": "number",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "运行场景，纹理 ID 只读",
+      "since": "0.1.2",
+      "status": "推荐",
+      "preferred": "Scene.environment.get_shadow_distance",
+      "error": "失效场景抛错",
+      "example": "Scene.environment.get_shadow_distance()"
+    },
+    {
+      "id": "Scene.environment.get_skybox_rotation",
+      "group": "Scene.environment",
+      "name": "get_skybox_rotation",
+      "params": [],
+      "returns": "number",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "运行场景，纹理 ID 只读",
+      "since": "0.1.2",
+      "status": "推荐",
+      "preferred": "Scene.environment.get_skybox_rotation",
+      "error": "失效场景抛错",
+      "example": "Scene.environment.get_skybox_rotation()"
+    },
+    {
+      "id": "Scene.environment.get_skybox_texture",
+      "group": "Scene.environment",
+      "name": "get_skybox_texture",
+      "params": [],
+      "returns": "string",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "运行场景，纹理 ID 只读",
+      "since": "0.1.2",
+      "status": "推荐",
+      "preferred": "Scene.environment.get_skybox_texture",
+      "error": "失效场景抛错",
+      "example": "Scene.environment.get_skybox_texture()"
+    },
+    {
+      "id": "Scene.environment.get_source",
+      "group": "Scene.environment",
+      "name": "get_source",
+      "params": [],
+      "returns": "string",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "运行场景，纹理 ID 只读",
+      "since": "0.1.2",
+      "status": "推荐",
+      "preferred": "Scene.environment.get_source",
+      "error": "失效场景抛错",
+      "example": "Scene.environment.get_source()"
+    },
+    {
+      "id": "Scene.environment.get_tone_mapping",
+      "group": "Scene.environment",
+      "name": "get_tone_mapping",
+      "params": [],
+      "returns": "string",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "运行场景，纹理 ID 只读",
+      "since": "0.1.2",
+      "status": "推荐",
+      "preferred": "Scene.environment.get_tone_mapping",
+      "error": "失效场景抛错",
+      "example": "Scene.environment.get_tone_mapping()"
+    },
+    {
+      "id": "Scene.environment.is_background_overridden",
+      "group": "Scene.environment",
+      "name": "is_background_overridden",
+      "params": [],
+      "returns": "boolean",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "运行场景，纹理 ID 只读",
+      "since": "0.1.2",
+      "status": "推荐",
+      "preferred": "Scene.environment.is_background_overridden",
+      "error": "失效场景抛错",
+      "example": "Scene.environment.is_background_overridden()"
+    },
+    {
+      "id": "Scene.environment.is_enabled",
+      "group": "Scene.environment",
+      "name": "is_enabled",
+      "params": [],
+      "returns": "boolean",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "运行场景，纹理 ID 只读",
+      "since": "0.1.2",
+      "status": "推荐",
+      "preferred": "Scene.environment.is_enabled",
+      "error": "失效场景抛错",
+      "example": "Scene.environment.is_enabled()"
+    },
+    {
+      "id": "Scene.environment.is_shadow_enabled",
+      "group": "Scene.environment",
+      "name": "is_shadow_enabled",
+      "params": [],
+      "returns": "boolean",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "运行场景，纹理 ID 只读",
+      "since": "0.1.2",
+      "status": "推荐",
+      "preferred": "Scene.environment.is_shadow_enabled",
+      "error": "失效场景抛错",
+      "example": "Scene.environment.is_shadow_enabled()"
+    },
+    {
+      "id": "Scene.environment.is_skybox_enabled",
+      "group": "Scene.environment",
+      "name": "is_skybox_enabled",
+      "params": [],
+      "returns": "boolean",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "运行场景，纹理 ID 只读",
+      "since": "0.1.2",
+      "status": "推荐",
+      "preferred": "Scene.environment.is_skybox_enabled",
+      "error": "失效场景抛错",
+      "example": "Scene.environment.is_skybox_enabled()"
+    },
+    {
+      "id": "Scene.environment.set_ambient_color",
+      "group": "Scene.environment",
+      "name": "set_ambient_color",
+      "params": [
+        [
+          "r",
+          "number"
+        ],
+        [
+          "g",
+          "number"
+        ],
+        [
+          "b",
+          "number"
+        ]
+      ],
+      "returns": "boolean,string",
+      "access": "写",
+      "environment": "Editor Play / Player",
+      "limit": "运行场景，纹理 ID 只读",
+      "since": "0.1.2",
+      "status": "推荐",
+      "preferred": "Scene.environment.set_ambient_color",
+      "error": "无效输入返回 false，失效场景抛错",
+      "example": "Scene.environment.set_ambient_color(r, g, b)"
+    },
+    {
+      "id": "Scene.environment.set_ambient_intensity",
+      "group": "Scene.environment",
+      "name": "set_ambient_intensity",
+      "params": [
+        [
+          "value",
+          "number"
+        ]
+      ],
+      "returns": "boolean,string",
+      "access": "写",
+      "environment": "Editor Play / Player",
+      "limit": "运行场景，纹理 ID 只读",
+      "since": "0.1.2",
+      "status": "推荐",
+      "preferred": "Scene.environment.set_ambient_intensity",
+      "error": "无效输入返回 false，失效场景抛错",
+      "example": "Scene.environment.set_ambient_intensity(value)"
+    },
+    {
+      "id": "Scene.environment.set_background_color",
+      "group": "Scene.environment",
+      "name": "set_background_color",
+      "params": [
+        [
+          "r",
+          "number"
+        ],
+        [
+          "g",
+          "number"
+        ],
+        [
+          "b",
+          "number"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "写",
+      "environment": "Editor Play / Player",
+      "limit": "运行场景，纹理 ID 只读",
+      "since": "0.1.2",
+      "status": "推荐",
+      "preferred": "Scene.environment.set_background_color",
+      "error": "无效输入返回 false，失效场景抛错",
+      "example": "Scene.environment.set_background_color(r, g, b)"
+    },
+    {
+      "id": "Scene.environment.set_background_override",
+      "group": "Scene.environment",
+      "name": "set_background_override",
+      "params": [
+        [
+          "enabled",
+          "boolean"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "写",
+      "environment": "Editor Play / Player",
+      "limit": "运行场景，纹理 ID 只读",
+      "since": "0.1.2",
+      "status": "推荐",
+      "preferred": "Scene.environment.set_background_override",
+      "error": "无效输入返回 false，失效场景抛错",
+      "example": "Scene.environment.set_background_override(enabled)"
+    },
+    {
+      "id": "Scene.environment.set_enabled",
+      "group": "Scene.environment",
+      "name": "set_enabled",
+      "params": [
+        [
+          "value",
+          "boolean"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "写",
+      "environment": "Editor Play / Player",
+      "limit": "运行场景，纹理 ID 只读",
+      "since": "0.1.2",
+      "status": "推荐",
+      "preferred": "Scene.environment.set_enabled",
+      "error": "无效输入返回 false，失效场景抛错",
+      "example": "Scene.environment.set_enabled(value)"
+    },
+    {
+      "id": "Scene.environment.set_exposure_ev",
+      "group": "Scene.environment",
+      "name": "set_exposure_ev",
+      "params": [
+        [
+          "value",
+          "number"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "写",
+      "environment": "Editor Play / Player",
+      "limit": "运行场景，纹理 ID 只读",
+      "since": "0.1.2",
+      "status": "推荐",
+      "preferred": "Scene.environment.set_exposure_ev",
+      "error": "无效输入返回 false，失效场景抛错",
+      "example": "Scene.environment.set_exposure_ev(value)"
+    },
+    {
+      "id": "Scene.environment.set_ibl_intensity",
+      "group": "Scene.environment",
+      "name": "set_ibl_intensity",
+      "params": [
+        [
+          "value",
+          "number"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "写",
+      "environment": "Editor Play / Player",
+      "limit": "运行场景，纹理 ID 只读",
+      "since": "0.1.2",
+      "status": "推荐",
+      "preferred": "Scene.environment.set_ibl_intensity",
+      "error": "无效输入返回 false，失效场景抛错",
+      "example": "Scene.environment.set_ibl_intensity(value)"
+    },
+    {
+      "id": "Scene.environment.set_ibl_rotation",
+      "group": "Scene.environment",
+      "name": "set_ibl_rotation",
+      "params": [
+        [
+          "value",
+          "number"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "写",
+      "environment": "Editor Play / Player",
+      "limit": "运行场景，纹理 ID 只读",
+      "since": "0.1.2",
+      "status": "推荐",
+      "preferred": "Scene.environment.set_ibl_rotation",
+      "error": "无效输入返回 false，失效场景抛错",
+      "example": "Scene.environment.set_ibl_rotation(value)"
+    },
+    {
+      "id": "Scene.environment.set_ibl_sync",
+      "group": "Scene.environment",
+      "name": "set_ibl_sync",
+      "params": [
+        [
+          "value",
+          "boolean"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "写",
+      "environment": "Editor Play / Player",
+      "limit": "运行场景，纹理 ID 只读",
+      "since": "0.1.2",
+      "status": "推荐",
+      "preferred": "Scene.environment.set_ibl_sync",
+      "error": "无效输入返回 false，失效场景抛错",
+      "example": "Scene.environment.set_ibl_sync(value)"
+    },
+    {
+      "id": "Scene.environment.set_shadow_bias",
+      "group": "Scene.environment",
+      "name": "set_shadow_bias",
+      "params": [
+        [
+          "value",
+          "number"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "写",
+      "environment": "Editor Play / Player",
+      "limit": "运行场景，纹理 ID 只读",
+      "since": "0.1.2",
+      "status": "推荐",
+      "preferred": "Scene.environment.set_shadow_bias",
+      "error": "无效输入返回 false，失效场景抛错",
+      "example": "Scene.environment.set_shadow_bias(value)"
+    },
+    {
+      "id": "Scene.environment.set_shadow_distance",
+      "group": "Scene.environment",
+      "name": "set_shadow_distance",
+      "params": [
+        [
+          "value",
+          "number"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "写",
+      "environment": "Editor Play / Player",
+      "limit": "运行场景，纹理 ID 只读",
+      "since": "0.1.2",
+      "status": "推荐",
+      "preferred": "Scene.environment.set_shadow_distance",
+      "error": "无效输入返回 false，失效场景抛错",
+      "example": "Scene.environment.set_shadow_distance(value)"
+    },
+    {
+      "id": "Scene.environment.set_shadow_enabled",
+      "group": "Scene.environment",
+      "name": "set_shadow_enabled",
+      "params": [
+        [
+          "value",
+          "boolean"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "写",
+      "environment": "Editor Play / Player",
+      "limit": "运行场景，纹理 ID 只读",
+      "since": "0.1.2",
+      "status": "推荐",
+      "preferred": "Scene.environment.set_shadow_enabled",
+      "error": "无效输入返回 false，失效场景抛错",
+      "example": "Scene.environment.set_shadow_enabled(value)"
+    },
+    {
+      "id": "Scene.environment.set_skybox_enabled",
+      "group": "Scene.environment",
+      "name": "set_skybox_enabled",
+      "params": [
+        [
+          "value",
+          "boolean"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "写",
+      "environment": "Editor Play / Player",
+      "limit": "运行场景，纹理 ID 只读",
+      "since": "0.1.2",
+      "status": "推荐",
+      "preferred": "Scene.environment.set_skybox_enabled",
+      "error": "无效输入返回 false，失效场景抛错",
+      "example": "Scene.environment.set_skybox_enabled(value)"
+    },
+    {
+      "id": "Scene.environment.set_skybox_rotation",
+      "group": "Scene.environment",
+      "name": "set_skybox_rotation",
+      "params": [
+        [
+          "value",
+          "number"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "写",
+      "environment": "Editor Play / Player",
+      "limit": "运行场景，纹理 ID 只读",
+      "since": "0.1.2",
+      "status": "推荐",
+      "preferred": "Scene.environment.set_skybox_rotation",
+      "error": "无效输入返回 false，失效场景抛错",
+      "example": "Scene.environment.set_skybox_rotation(value)"
+    },
+    {
+      "id": "Scene.environment.set_source",
+      "group": "Scene.environment",
+      "name": "set_source",
+      "params": [
+        [
+          "value",
+          "string"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "写",
+      "environment": "Editor Play / Player",
+      "limit": "运行场景，纹理 ID 只读",
+      "since": "0.1.2",
+      "status": "推荐",
+      "preferred": "Scene.environment.set_source",
+      "error": "无效输入返回 false，失效场景抛错",
+      "example": "Scene.environment.set_source(value)"
+    },
+    {
+      "id": "Scene.environment.set_tone_mapping",
+      "group": "Scene.environment",
+      "name": "set_tone_mapping",
+      "params": [
+        [
+          "value",
+          "string"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "写",
+      "environment": "Editor Play / Player",
+      "limit": "运行场景，纹理 ID 只读",
+      "since": "0.1.2",
+      "status": "推荐",
+      "preferred": "Scene.environment.set_tone_mapping",
+      "error": "无效输入返回 false，失效场景抛错",
+      "example": "Scene.environment.set_tone_mapping(value)"
+    },
+    {
+      "id": "Task.cancel",
+      "group": "Task",
+      "name": "cancel",
+      "params": [
+        [
+          "id",
+          "integer"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "行为",
+      "environment": "Editor Play / Player",
+      "limit": "当前实例协程，等待只在任务内使用",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Task.cancel",
+      "error": "参数、后端或上下文不符抛出 Lua 错误",
+      "example": "Task.cancel(id)"
+    },
+    {
+      "id": "Task.spawn",
+      "group": "Task",
+      "name": "spawn",
+      "params": [
+        [
+          "fn",
+          "function"
+        ]
+      ],
+      "returns": "integer",
+      "access": "行为",
+      "environment": "Editor Play / Player",
+      "limit": "当前实例协程，等待只在任务内使用",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Task.spawn",
+      "error": "参数、后端或上下文不符抛出 Lua 错误",
+      "example": "Task.spawn(fn)"
+    },
+    {
+      "id": "Task.wait_frames",
+      "group": "Task",
+      "name": "wait_frames",
+      "params": [
+        [
+          "count",
+          "integer"
+        ]
+      ],
+      "returns": "void",
+      "access": "行为",
+      "environment": "Editor Play / Player",
+      "limit": "当前实例协程，等待只在任务内使用",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Task.wait_frames",
+      "error": "参数、后端或上下文不符抛出 Lua 错误",
+      "example": "Task.wait_frames(count)"
+    },
+    {
+      "id": "Task.wait_seconds",
+      "group": "Task",
+      "name": "wait_seconds",
+      "params": [
+        [
+          "seconds",
+          "number"
+        ]
+      ],
+      "returns": "void",
+      "access": "行为",
+      "environment": "Editor Play / Player",
+      "limit": "当前实例协程，等待只在任务内使用",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "Task.wait_seconds",
+      "error": "参数、后端或上下文不符抛出 Lua 错误",
+      "example": "Task.wait_seconds(seconds)"
+    },
+    {
+      "id": "UI.button",
+      "group": "UI",
+      "name": "button",
+      "params": [
+        [
+          "id",
+          "string"
+        ],
+        [
+          "text",
+          "string"
+        ],
+        [
+          "x",
+          "number"
+        ],
+        [
+          "y",
+          "number"
+        ],
+        [
+          "w",
+          "number"
+        ],
+        [
+          "h",
+          "number"
+        ],
+        [
+          "enabled",
+          "boolean?"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "行为",
+      "environment": "Editor Play / Player",
+      "limit": "仅 on_ui，有绘制预算",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "UI.button",
+      "error": "参数、后端或上下文不符抛出 Lua 错误",
+      "example": "UI.button(id, text, x, y, w, h, enabled)"
+    },
+    {
+      "id": "UI.label",
+      "group": "UI",
+      "name": "label",
+      "params": [
+        [
+          "text",
+          "string"
+        ],
+        [
+          "x",
+          "number"
+        ],
+        [
+          "y",
+          "number"
+        ],
+        [
+          "scale",
+          "number?"
+        ]
+      ],
+      "returns": "void",
+      "access": "行为",
+      "environment": "Editor Play / Player",
+      "limit": "仅 on_ui，有绘制预算",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "UI.label",
+      "error": "参数、后端或上下文不符抛出 Lua 错误",
+      "example": "UI.label(text, x, y, scale)"
+    },
+    {
+      "id": "UI.panel",
+      "group": "UI",
+      "name": "panel",
+      "params": [
+        [
+          "x",
+          "number"
+        ],
+        [
+          "y",
+          "number"
+        ],
+        [
+          "w",
+          "number"
+        ],
+        [
+          "h",
+          "number"
+        ]
+      ],
+      "returns": "void",
+      "access": "行为",
+      "environment": "Editor Play / Player",
+      "limit": "仅 on_ui，有绘制预算",
+      "since": "≤0.1.1",
+      "status": "推荐",
+      "preferred": "UI.panel",
+      "error": "参数、后端或上下文不符抛出 Lua 错误",
+      "example": "UI.panel(x, y, w, h)"
+    },
+    {
+      "id": "Entity.field",
+      "group": "Entity",
+      "name": "field",
+      "params": [
+        [
+          "mode",
+          "string"
+        ],
+        [
+          "id",
+          "string"
+        ],
+        [
+          "component",
+          "string"
+        ],
+        [
+          "key",
+          "string"
+        ],
+        [
+          "value",
+          "any?"
+        ]
+      ],
+      "returns": "any",
+      "access": "行为",
+      "environment": "Editor Play / Player",
+      "limit": "实体脚本沙箱",
+      "since": "≤0.1.1",
+      "status": "图运行时",
+      "preferred": "Entity.field",
+      "error": "注册表字段，数组或非法写入抛错",
+      "example": "Entity.field(mode, id, component, key, value)"
+    },
+    {
+      "id": "Entity.get_local_euler",
+      "group": "Entity",
+      "name": "get_local_euler",
+      "params": [
+        [
+          "id",
+          "string"
+        ]
+      ],
+      "returns": "Vec3?",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "实体脚本沙箱",
+      "since": "≤0.1.1",
+      "status": "快捷",
+      "preferred": "Component.Transform.get_local_euler",
+      "error": "参数错误抛出 Lua 错误",
+      "example": "Entity.get_local_euler(id)"
+    },
+    {
+      "id": "Entity.get_local_position",
+      "group": "Entity",
+      "name": "get_local_position",
+      "params": [
+        [
+          "id",
+          "string"
+        ]
+      ],
+      "returns": "Vec3?",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "实体脚本沙箱",
+      "since": "≤0.1.1",
+      "status": "快捷",
+      "preferred": "Component.Transform.get_local_position",
+      "error": "参数错误抛出 Lua 错误",
+      "example": "Entity.get_local_position(id)"
+    },
+    {
+      "id": "Entity.get_local_rotation",
+      "group": "Entity",
+      "name": "get_local_rotation",
+      "params": [
+        [
+          "id",
+          "string"
+        ]
+      ],
+      "returns": "Quaternion?",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "实体脚本沙箱",
+      "since": "≤0.1.1",
+      "status": "快捷",
+      "preferred": "Component.Transform.get_local_rotation",
+      "error": "参数错误抛出 Lua 错误",
+      "example": "Entity.get_local_rotation(id)"
+    },
+    {
+      "id": "Entity.get_local_scale",
+      "group": "Entity",
+      "name": "get_local_scale",
+      "params": [
+        [
+          "id",
+          "string"
+        ]
+      ],
+      "returns": "Vec3?",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "实体脚本沙箱",
+      "since": "≤0.1.1",
+      "status": "快捷",
+      "preferred": "Component.Transform.get_local_scale",
+      "error": "参数错误抛出 Lua 错误",
+      "example": "Entity.get_local_scale(id)"
+    },
+    {
+      "id": "Entity.get_world_euler",
+      "group": "Entity",
+      "name": "get_world_euler",
+      "params": [
+        [
+          "id",
+          "string"
+        ]
+      ],
+      "returns": "Vec3?",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "实体脚本沙箱",
+      "since": "≤0.1.1",
+      "status": "快捷",
+      "preferred": "Component.Transform.get_world_euler",
+      "error": "参数错误抛出 Lua 错误",
+      "example": "Entity.get_world_euler(id)"
+    },
+    {
+      "id": "Entity.get_world_position",
+      "group": "Entity",
+      "name": "get_world_position",
+      "params": [
+        [
+          "id",
+          "string"
+        ]
+      ],
+      "returns": "Vec3?",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "实体脚本沙箱",
+      "since": "≤0.1.1",
+      "status": "快捷",
+      "preferred": "Component.Transform.get_world_position",
+      "error": "参数错误抛出 Lua 错误",
+      "example": "Entity.get_world_position(id)"
+    },
+    {
+      "id": "Entity.get_world_rotation",
+      "group": "Entity",
+      "name": "get_world_rotation",
+      "params": [
+        [
+          "id",
+          "string"
+        ]
+      ],
+      "returns": "Quaternion?",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "实体脚本沙箱",
+      "since": "≤0.1.1",
+      "status": "快捷",
+      "preferred": "Component.Transform.get_world_rotation",
+      "error": "参数错误抛出 Lua 错误",
+      "example": "Entity.get_world_rotation(id)"
+    },
+    {
+      "id": "Entity.get_world_scale",
+      "group": "Entity",
+      "name": "get_world_scale",
+      "params": [
+        [
+          "id",
+          "string"
+        ]
+      ],
+      "returns": "Vec3?",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "实体脚本沙箱",
+      "since": "≤0.1.1",
+      "status": "快捷",
+      "preferred": "Component.Transform.get_world_scale",
+      "error": "参数错误抛出 Lua 错误",
+      "example": "Entity.get_world_scale(id)"
+    },
+    {
+      "id": "Entity.set_local_euler",
+      "group": "Entity",
+      "name": "set_local_euler",
+      "params": [
+        [
+          "id",
+          "string"
+        ],
+        [
+          "value",
+          "Vec3"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "写",
+      "environment": "Editor Play / Player",
+      "limit": "实体脚本沙箱",
+      "since": "≤0.1.1",
+      "status": "快捷",
+      "preferred": "Component.Transform.set_local_euler",
+      "error": "拒绝返回 false，保留原值",
+      "example": "Entity.set_local_euler(id, value)"
+    },
+    {
+      "id": "Entity.set_local_position",
+      "group": "Entity",
+      "name": "set_local_position",
+      "params": [
+        [
+          "id",
+          "string"
+        ],
+        [
+          "value",
+          "Vec3"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "写",
+      "environment": "Editor Play / Player",
+      "limit": "实体脚本沙箱",
+      "since": "≤0.1.1",
+      "status": "快捷",
+      "preferred": "Component.Transform.set_local_position",
+      "error": "拒绝返回 false，保留原值",
+      "example": "Entity.set_local_position(id, value)"
+    },
+    {
+      "id": "Entity.set_local_rotation",
+      "group": "Entity",
+      "name": "set_local_rotation",
+      "params": [
+        [
+          "id",
+          "string"
+        ],
+        [
+          "value",
+          "Quaternion"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "写",
+      "environment": "Editor Play / Player",
+      "limit": "实体脚本沙箱",
+      "since": "≤0.1.1",
+      "status": "快捷",
+      "preferred": "Component.Transform.set_local_rotation",
+      "error": "拒绝返回 false，保留原值",
+      "example": "Entity.set_local_rotation(id, value)"
+    },
+    {
+      "id": "Entity.set_local_scale",
+      "group": "Entity",
+      "name": "set_local_scale",
+      "params": [
+        [
+          "id",
+          "string"
+        ],
+        [
+          "value",
+          "Vec3"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "写",
+      "environment": "Editor Play / Player",
+      "limit": "实体脚本沙箱",
+      "since": "≤0.1.1",
+      "status": "快捷",
+      "preferred": "Component.Transform.set_local_scale",
+      "error": "拒绝返回 false，保留原值",
+      "example": "Entity.set_local_scale(id, value)"
+    },
+    {
+      "id": "Entity.set_sprite_tint",
+      "group": "Entity",
+      "name": "set_sprite_tint",
+      "params": [
+        [
+          "id",
+          "string"
+        ],
+        [
+          "r",
+          "number"
+        ],
+        [
+          "g",
+          "number"
+        ],
+        [
+          "b",
+          "number"
+        ],
+        [
+          "a",
+          "number"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "写",
+      "environment": "Editor Play / Player",
+      "limit": "实体脚本沙箱",
+      "since": "≤0.1.1",
+      "status": "兼容",
+      "preferred": "Component.Sprite.set_tint",
+      "error": "拒绝返回 false，保留原值",
+      "example": "Entity.set_sprite_tint(id, r, g, b, a)"
+    },
+    {
+      "id": "Entity.set_world_euler",
+      "group": "Entity",
+      "name": "set_world_euler",
+      "params": [
+        [
+          "id",
+          "string"
+        ],
+        [
+          "value",
+          "Vec3"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "写",
+      "environment": "Editor Play / Player",
+      "limit": "实体脚本沙箱",
+      "since": "≤0.1.1",
+      "status": "快捷",
+      "preferred": "Component.Transform.set_world_euler",
+      "error": "拒绝返回 false，保留原值",
+      "example": "Entity.set_world_euler(id, value)"
+    },
+    {
+      "id": "Entity.set_world_position",
+      "group": "Entity",
+      "name": "set_world_position",
+      "params": [
+        [
+          "id",
+          "string"
+        ],
+        [
+          "value",
+          "Vec3"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "写",
+      "environment": "Editor Play / Player",
+      "limit": "实体脚本沙箱",
+      "since": "≤0.1.1",
+      "status": "快捷",
+      "preferred": "Component.Transform.set_world_position",
+      "error": "拒绝返回 false，保留原值",
+      "example": "Entity.set_world_position(id, value)"
+    },
+    {
+      "id": "Entity.set_world_rotation",
+      "group": "Entity",
+      "name": "set_world_rotation",
+      "params": [
+        [
+          "id",
+          "string"
+        ],
+        [
+          "value",
+          "Quaternion"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "写",
+      "environment": "Editor Play / Player",
+      "limit": "实体脚本沙箱",
+      "since": "≤0.1.1",
+      "status": "快捷",
+      "preferred": "Component.Transform.set_world_rotation",
+      "error": "拒绝返回 false，保留原值",
+      "example": "Entity.set_world_rotation(id, value)"
+    },
+    {
+      "id": "Entity.set_world_scale",
+      "group": "Entity",
+      "name": "set_world_scale",
+      "params": [
+        [
+          "id",
+          "string"
+        ],
+        [
+          "value",
+          "Vec3"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "写",
+      "environment": "Editor Play / Player",
+      "limit": "实体脚本沙箱",
+      "since": "≤0.1.1",
+      "status": "快捷",
+      "preferred": "Component.Transform.set_world_scale",
+      "error": "拒绝返回 false，保留原值",
+      "example": "Entity.set_world_scale(id, value)"
+    },
+    {
+      "id": "Physics.get_velocity",
+      "group": "Physics",
+      "name": "get_velocity",
+      "params": [],
+      "returns": "number,number",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "XY / 速度仅 Box2D，world 指定 Box2D 或 Jolt",
+      "since": "≤0.1.1",
+      "status": "兼容",
+      "preferred": "Box2D.get_velocity",
+      "error": "参数错误抛出 Lua 错误",
+      "example": "Physics.get_velocity()"
+    },
+    {
+      "id": "Physics.overlap_point_xy",
+      "group": "Physics",
+      "name": "overlap_point_xy",
+      "params": [
+        [
+          "x",
+          "number"
+        ],
+        [
+          "y",
+          "number"
+        ],
+        [
+          "filter",
+          "table?"
+        ]
+      ],
+      "returns": "table",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "XY / 速度仅 Box2D，world 指定 Box2D 或 Jolt",
+      "since": "≤0.1.1",
+      "status": "兼容",
+      "preferred": "Box2D.overlap_point_xy",
+      "error": "参数错误抛出 Lua 错误",
+      "example": "Physics.overlap_point_xy(x, y, filter)"
+    },
+    {
+      "id": "Physics.raycast_xy",
+      "group": "Physics",
+      "name": "raycast_xy",
+      "params": [
+        [
+          "x",
+          "number"
+        ],
+        [
+          "y",
+          "number"
+        ],
+        [
+          "dx",
+          "number"
+        ],
+        [
+          "dy",
+          "number"
+        ],
+        [
+          "filter",
+          "table?"
+        ]
+      ],
+      "returns": "table",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "XY / 速度仅 Box2D，world 指定 Box2D 或 Jolt",
+      "since": "≤0.1.1",
+      "status": "兼容",
+      "preferred": "Box2D.raycast_xy",
+      "error": "参数错误抛出 Lua 错误",
+      "example": "Physics.raycast_xy(x, y, dx, dy, filter)"
+    },
+    {
+      "id": "Physics.set_velocity",
+      "group": "Physics",
+      "name": "set_velocity",
+      "params": [
+        [
+          "x",
+          "number"
+        ],
+        [
+          "y",
+          "number"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "写",
+      "environment": "Editor Play / Player",
+      "limit": "XY / 速度仅 Box2D，world 指定 Box2D 或 Jolt",
+      "since": "≤0.1.1",
+      "status": "兼容",
+      "preferred": "Box2D.set_velocity",
+      "error": "拒绝返回 false，保留原值",
+      "example": "Physics.set_velocity(x, y)"
+    },
+    {
+      "id": "Scene.get_camera_projection",
+      "group": "Scene",
+      "name": "get_camera_projection",
+      "params": [
+        [
+          "id",
+          "string"
+        ]
+      ],
+      "returns": "integer",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "实体脚本沙箱",
+      "since": "≤0.1.1",
+      "status": "兼容",
+      "preferred": "Component.Camera.get_projection",
+      "error": "参数错误抛出 Lua 错误",
+      "example": "Scene.get_camera_projection(id)"
+    },
+    {
+      "id": "Scene.set_camera_projection",
+      "group": "Scene",
+      "name": "set_camera_projection",
+      "params": [
+        [
+          "id",
+          "string"
+        ],
+        [
+          "mode",
+          "integer"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "写",
+      "environment": "Editor Play / Player",
+      "limit": "实体脚本沙箱",
+      "since": "≤0.1.1",
+      "status": "兼容",
+      "preferred": "Component.Camera.set_projection",
+      "error": "拒绝返回 false，保留原值",
+      "example": "Scene.set_camera_projection(id, mode)"
+    },
+    {
+      "id": "Scene.set_sprite_tint",
+      "group": "Scene",
+      "name": "set_sprite_tint",
+      "params": [
+        [
+          "id",
+          "string"
+        ],
+        [
+          "r",
+          "number"
+        ],
+        [
+          "g",
+          "number"
+        ],
+        [
+          "b",
+          "number"
+        ],
+        [
+          "a",
+          "number"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "写",
+      "environment": "Editor Play / Player",
+      "limit": "实体脚本沙箱",
+      "since": "≤0.1.1",
+      "status": "兼容",
+      "preferred": "Component.Sprite.set_tint",
+      "error": "拒绝返回 false，保留原值",
+      "example": "Scene.set_sprite_tint(id, r, g, b, a)"
+    },
+    {
+      "id": "Transform.get_local_euler",
+      "group": "Transform",
+      "name": "get_local_euler",
+      "params": [],
+      "returns": "Vec3",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "实体脚本沙箱",
+      "since": "≤0.1.1",
+      "status": "快捷",
+      "preferred": "Component.Transform.get_local_euler",
+      "error": "参数、后端或上下文不符抛出 Lua 错误",
+      "example": "Transform.get_local_euler()"
+    },
+    {
+      "id": "Transform.get_local_position",
+      "group": "Transform",
+      "name": "get_local_position",
+      "params": [],
+      "returns": "Vec3",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "实体脚本沙箱",
+      "since": "≤0.1.1",
+      "status": "快捷",
+      "preferred": "Component.Transform.get_local_position",
+      "error": "参数、后端或上下文不符抛出 Lua 错误",
+      "example": "Transform.get_local_position()"
+    },
+    {
+      "id": "Transform.get_local_rotation",
+      "group": "Transform",
+      "name": "get_local_rotation",
+      "params": [],
+      "returns": "Quaternion",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "实体脚本沙箱",
+      "since": "≤0.1.1",
+      "status": "快捷",
+      "preferred": "Component.Transform.get_local_rotation",
+      "error": "参数、后端或上下文不符抛出 Lua 错误",
+      "example": "Transform.get_local_rotation()"
+    },
+    {
+      "id": "Transform.get_local_scale",
+      "group": "Transform",
+      "name": "get_local_scale",
+      "params": [],
+      "returns": "Vec3",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "实体脚本沙箱",
+      "since": "≤0.1.1",
+      "status": "快捷",
+      "preferred": "Component.Transform.get_local_scale",
+      "error": "参数、后端或上下文不符抛出 Lua 错误",
+      "example": "Transform.get_local_scale()"
+    },
+    {
+      "id": "Transform.get_world_euler",
+      "group": "Transform",
+      "name": "get_world_euler",
+      "params": [],
+      "returns": "Vec3",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "实体脚本沙箱",
+      "since": "≤0.1.1",
+      "status": "快捷",
+      "preferred": "Component.Transform.get_world_euler",
+      "error": "参数、后端或上下文不符抛出 Lua 错误",
+      "example": "Transform.get_world_euler()"
+    },
+    {
+      "id": "Transform.get_world_position",
+      "group": "Transform",
+      "name": "get_world_position",
+      "params": [],
+      "returns": "Vec3",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "实体脚本沙箱",
+      "since": "≤0.1.1",
+      "status": "快捷",
+      "preferred": "Component.Transform.get_world_position",
+      "error": "参数、后端或上下文不符抛出 Lua 错误",
+      "example": "Transform.get_world_position()"
+    },
+    {
+      "id": "Transform.get_world_rotation",
+      "group": "Transform",
+      "name": "get_world_rotation",
+      "params": [],
+      "returns": "Quaternion",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "实体脚本沙箱",
+      "since": "≤0.1.1",
+      "status": "快捷",
+      "preferred": "Component.Transform.get_world_rotation",
+      "error": "参数、后端或上下文不符抛出 Lua 错误",
+      "example": "Transform.get_world_rotation()"
+    },
+    {
+      "id": "Transform.get_world_scale",
+      "group": "Transform",
+      "name": "get_world_scale",
+      "params": [],
+      "returns": "Vec3",
+      "access": "读",
+      "environment": "Editor Play / Player",
+      "limit": "实体脚本沙箱",
+      "since": "≤0.1.1",
+      "status": "快捷",
+      "preferred": "Component.Transform.get_world_scale",
+      "error": "参数、后端或上下文不符抛出 Lua 错误",
+      "example": "Transform.get_world_scale()"
+    },
+    {
+      "id": "Transform.set_local_euler",
+      "group": "Transform",
+      "name": "set_local_euler",
+      "params": [
+        [
+          "value",
+          "Vec3"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "写",
+      "environment": "Editor Play / Player",
+      "limit": "实体脚本沙箱",
+      "since": "≤0.1.1",
+      "status": "快捷",
+      "preferred": "Component.Transform.set_local_euler",
+      "error": "参数、后端或上下文不符抛出 Lua 错误",
+      "example": "Transform.set_local_euler(value)"
+    },
+    {
+      "id": "Transform.set_local_position",
+      "group": "Transform",
+      "name": "set_local_position",
+      "params": [
+        [
+          "value",
+          "Vec3"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "写",
+      "environment": "Editor Play / Player",
+      "limit": "实体脚本沙箱",
+      "since": "≤0.1.1",
+      "status": "快捷",
+      "preferred": "Component.Transform.set_local_position",
+      "error": "参数、后端或上下文不符抛出 Lua 错误",
+      "example": "Transform.set_local_position(value)"
+    },
+    {
+      "id": "Transform.set_local_rotation",
+      "group": "Transform",
+      "name": "set_local_rotation",
+      "params": [
+        [
+          "value",
+          "Quaternion"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "写",
+      "environment": "Editor Play / Player",
+      "limit": "实体脚本沙箱",
+      "since": "≤0.1.1",
+      "status": "快捷",
+      "preferred": "Component.Transform.set_local_rotation",
+      "error": "参数、后端或上下文不符抛出 Lua 错误",
+      "example": "Transform.set_local_rotation(value)"
+    },
+    {
+      "id": "Transform.set_local_scale",
+      "group": "Transform",
+      "name": "set_local_scale",
+      "params": [
+        [
+          "value",
+          "Vec3"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "写",
+      "environment": "Editor Play / Player",
+      "limit": "实体脚本沙箱",
+      "since": "≤0.1.1",
+      "status": "快捷",
+      "preferred": "Component.Transform.set_local_scale",
+      "error": "参数、后端或上下文不符抛出 Lua 错误",
+      "example": "Transform.set_local_scale(value)"
+    },
+    {
+      "id": "Transform.set_world_euler",
+      "group": "Transform",
+      "name": "set_world_euler",
+      "params": [
+        [
+          "value",
+          "Vec3"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "写",
+      "environment": "Editor Play / Player",
+      "limit": "实体脚本沙箱",
+      "since": "≤0.1.1",
+      "status": "快捷",
+      "preferred": "Component.Transform.set_world_euler",
+      "error": "参数、后端或上下文不符抛出 Lua 错误",
+      "example": "Transform.set_world_euler(value)"
+    },
+    {
+      "id": "Transform.set_world_position",
+      "group": "Transform",
+      "name": "set_world_position",
+      "params": [
+        [
+          "value",
+          "Vec3"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "写",
+      "environment": "Editor Play / Player",
+      "limit": "实体脚本沙箱",
+      "since": "≤0.1.1",
+      "status": "快捷",
+      "preferred": "Component.Transform.set_world_position",
+      "error": "参数、后端或上下文不符抛出 Lua 错误",
+      "example": "Transform.set_world_position(value)"
+    },
+    {
+      "id": "Transform.set_world_rotation",
+      "group": "Transform",
+      "name": "set_world_rotation",
+      "params": [
+        [
+          "value",
+          "Quaternion"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "写",
+      "environment": "Editor Play / Player",
+      "limit": "实体脚本沙箱",
+      "since": "≤0.1.1",
+      "status": "快捷",
+      "preferred": "Component.Transform.set_world_rotation",
+      "error": "参数、后端或上下文不符抛出 Lua 错误",
+      "example": "Transform.set_world_rotation(value)"
+    },
+    {
+      "id": "Transform.set_world_scale",
+      "group": "Transform",
+      "name": "set_world_scale",
+      "params": [
+        [
+          "value",
+          "Vec3"
+        ]
+      ],
+      "returns": "boolean",
+      "access": "写",
+      "environment": "Editor Play / Player",
+      "limit": "实体脚本沙箱",
+      "since": "≤0.1.1",
+      "status": "快捷",
+      "preferred": "Component.Transform.set_world_scale",
+      "error": "参数、后端或上下文不符抛出 Lua 错误",
+      "example": "Transform.set_world_scale(value)"
+    }
+  ]
+}

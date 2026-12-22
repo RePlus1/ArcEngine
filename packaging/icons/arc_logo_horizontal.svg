@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 64" width="560" height="128" fill="none">
+  <defs>
+    <linearGradient id="arcA_h" x1="12" y1="54" x2="52" y2="10" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2EA8FF"/>
+      <stop offset="100%" stop-color="#00E5CC"/>
+    </linearGradient>
+    <linearGradient id="arcC_h" x1="9" y1="41" x2="53" y2="26" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2EA8FF"/>
+      <stop offset="60%" stop-color="#00E5CC"/>
+      <stop offset="100%" stop-color="#9BFBF0"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(4,0)">
+    <path d="M32 9L12 53H21.5L32 28.5L42.5 53H52L32 9Z" fill="url(#arcA_h)"/>
+    <path d="M9 41C17 26 35 21 53 26" stroke="url(#arcC_h)" stroke-width="4.5" stroke-linecap="round"/>
+    <path d="M53 17.5L55.1 23.9L61.5 26L55.1 28.1L53 34.5L50.9 28.1L44.5 26L50.9 23.9L53 17.5Z" fill="#FFFFFF"/>
+  </g>
+  <text x="76" y="43" font-family="Segoe UI, Inter, system-ui, sans-serif" font-size="32" letter-spacing="-0.6">
+    <tspan font-weight="800" fill="#2EA8FF">Arc</tspan><tspan font-weight="400" fill="#ECF2FA">Engine</tspan>
+  </text>
+</svg>

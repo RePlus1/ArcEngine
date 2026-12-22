@@ -1,0 +1,16 @@
+ARC_SCENE 12
+name "AI Provider Sample"
+physics 0 -9.81 0 0 -9.81 0
+entity_count 1
+entity 66000000-0000-0000-0000-000000000003 "Camera"
+transform 0 0 10 0 0 0 1 1 1 1 none
+camera 1 10 1 .035 .05 .08 1 0 1.04719755 .1 150
+sprite 0
+script 0
+rigidbody2d 0
+boxcollider2d 0
+mesh 0
+RigidBody3D 0
+Collider3D 0
+CharacterController 0
+end

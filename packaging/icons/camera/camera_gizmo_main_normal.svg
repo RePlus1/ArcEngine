@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="256" height="256" fill="none">
+  <!-- Outer High-Contrast Dark Halo Shield -->
+  <g fill="#11151D" stroke="#11151D" stroke-width="6" stroke-linejoin="round">
+    <circle cx="20" cy="21" r="8.5"/>
+    <circle cx="35.5" cy="19.5" r="9.5"/>
+    <rect x="12" y="28" width="29" height="21" rx="4.5"/>
+    <path d="M41 33.5L54 26.5V50.5L41 43.5V33.5Z"/>
+  </g>
+  <!-- Film Reels (Unselected Cool Silver-Blue) -->
+  <circle cx="20" cy="21" r="8.5" fill="#8FA3BF"/>
+  <circle cx="20" cy="21" r="3.2" fill="#11151D"/>
+  <circle cx="35.5" cy="19.5" r="9.5" fill="#B8C7DC"/>
+  <circle cx="35.5" cy="19.5" r="3.6" fill="#11151D"/>
+  <!-- Camera Body -->
+  <rect x="12" y="28" width="29" height="21" rx="4.5" fill="#B8C7DC"/>
+  <rect x="16.5" y="33" width="11" height="4" rx="2" fill="#FFFFFF" fill-opacity="0.32"/>
+  <circle cx="34.5" cy="42.5" r="2.3" fill="#11151D"/>
+  <!-- Lens Hood Cone -->
+  <path d="M41 33.5L54 26.5V50.5L41 43.5V33.5Z" fill="#2EA8FF"/>
+  <path d="M41 33.5L54 26.5V34L41 37.5V33.5Z" fill="#FFFFFF" fill-opacity="0.25"/>
+  <!-- Main Camera 4-Point Arc Spark Badge -->
+  <path d="M51 9.5L52.8 15.1L58.4 16.9L52.8 18.7L51 24.3L49.2 18.7L43.6 16.9L49.2 15.1L51 9.5Z" fill="#11151D" stroke="#11151D" stroke-width="3.2" stroke-linejoin="round"/>
+  <path d="M51 9.5L52.8 15.1L58.4 16.9L52.8 18.7L51 24.3L49.2 18.7L43.6 16.9L49.2 15.1L51 9.5Z" fill="#00E5CC"/>
+  <circle cx="51" cy="16.9" r="1.8" fill="#FFFFFF"/>
+</svg>

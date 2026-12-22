@@ -1,0 +1,13 @@
+ARC_PREFAB 1
+root 20000000-0000-0000-0000-000000000001
+ARC_SCENE 3
+name "Pickup"
+entity_count 1
+entity 20000000-0000-0000-0000-000000000001 "Spawned Pickup"
+transform 0 0 0 1 1 none
+camera 0
+sprite 1 none 1 0.8 0.1 1 0.6 0.6 3
+script 1 a790ce31-f36b-46af-90ab-25e81c6a0031 1 0
+rigidbody2d 0
+boxcollider2d 1 0.6 0.6 0 0 1 0 0 1
+end

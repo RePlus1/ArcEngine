@@ -1,0 +1,66 @@
+ARC_SCENE 8
+name "Model Mixed Validation"
+entity_count 7
+entity 75000000-0000-0000-0000-000000000101 "Perspective Camera"
+transform 0 0 8 0 0 0 1 1 1 1 none
+camera 1 6 1 0.04 0.05 0.08 1 1 1.04719755 0.1 100
+sprite 0
+script 0
+rigidbody2d 0
+boxcollider2d 0
+mesh 0
+end
+entity 75000000-0000-0000-0000-000000000102 "Static multi material model"
+transform 0 0 0 0 0 0 1 1 1 1 none
+camera 0
+sprite 0
+script 0
+rigidbody2d 0
+boxcollider2d 0
+mesh 1 "{\"version\":1,\"mesh\":\"75000000-0000-0000-0000-000000000002\",\"materials\":[],\"enabled\":true}"
+end
+entity 75000000-0000-0000-0000-000000000103 "Mirrored nonuniform model"
+transform 1 1.8 -0.3 0 0 0 1 -0.55 0.7 1 none
+camera 0
+sprite 0
+script 0
+rigidbody2d 0
+boxcollider2d 0
+mesh 1 "{\"version\":1,\"mesh\":\"75000000-0000-0000-0000-000000000002\",\"materials\":[],\"enabled\":true}"
+end
+entity 75000000-0000-0000-0000-000000000104 "Blue world background"
+transform 0 0 -1 0 0 0 1 1 1 1 none
+camera 0
+sprite 1 none 0.05 0.15 0.9 1 5 3.8 0 1 0 0.5 1 0
+script 0
+rigidbody2d 0
+boxcollider2d 0
+mesh 0
+end
+entity 75000000-0000-0000-0000-000000000105 "Transparent mesh"
+transform -0.4 0 0.8 0 0 0 1 0.7 0.7 1 none
+camera 0
+sprite 0
+script 0
+rigidbody2d 0
+boxcollider2d 0
+mesh 1 "{\"version\":1,\"mesh\":\"75000000-0000-0000-0000-000000000002\",\"materials\":[\"75000000-0000-0000-0000-000000000007\",\"75000000-0000-0000-0000-000000000007\"],\"enabled\":true}"
+end
+entity 75000000-0000-0000-0000-000000000106 "Cyan transparent sprite"
+transform 0.7 0 0.6 0 0 0 1 1 1 1 none
+camera 0
+sprite 1 none 0 1 1 0.5 2 2 0 1 2 0.5 1 0
+script 0
+rigidbody2d 0
+boxcollider2d 0
+mesh 0
+end
+entity 75000000-0000-0000-0000-000000000107 "Legacy layer overlay"
+transform -2.2 -1.5 -10 0 0 0 1 1 1 1 none
+camera 0
+sprite 1 none 1 1 0 1 0.4 0.4 8 0 2 0.5 1 0
+script 0
+rigidbody2d 0
+boxcollider2d 0
+mesh 0
+end

@@ -1,0 +1,30 @@
+ARC_SCENE 14
+name "Component Composition"
+physics 0 -9.81 0 0 -9.81 0
+entity_count 2
+entity 80000000-0000-0000-0000-000000000001 "Camera"
+transform 0 0 0 0 0 0 1 1 1 1 none
+camera 1 8 1 0.055 0.075 0.11 1 0 1.04719755 -1 1
+sprite 0
+script 0
+rigidbody2d 0
+boxcollider2d 0
+mesh 0
+RigidBody3D 0
+Collider3D 0
+CharacterController 0
+extensions "{\"scripts\":[],\"data\":[]}"
+end
+entity 80000000-0000-0000-0000-000000000002 "Damage + Pickup + OpenDoor"
+transform 0 0 0 0 0 0 1 1 1 1 none
+camera 0
+sprite 1 none 0.95 0.42 0.2 1 2 2 0 0 2 0.5 1 0
+script 1 ec820dd6-e238-5a16-9a11-f9f81817f960 1 0
+rigidbody2d 0
+boxcollider2d 0
+mesh 0
+RigidBody3D 0
+Collider3D 0
+CharacterController 0
+extensions "{\"scripts\":[{\"id\":\"d75a3825-769c-52b6-8922-d9780d5c0b98\",\"asset\":\"ec820dd6-e238-5a16-9a11-f9f81817f960\",\"enabled\":true,\"parameters\":{},\"component\":{\"type\":\"project.Health\",\"version\":1,\"values\":{\"hp\":100,\"amount\":25},\"references\":{}}},{\"id\":\"18d148ba-ee20-5f28-993d-1bb08aebb762\",\"asset\":\"b0ca3267-542f-5217-9542-4ef8ab7e0b40\",\"enabled\":true,\"parameters\":{},\"component\":{\"type\":\"project.Inventory\",\"version\":1,\"values\":{\"keys\":0,\"pickupKeys\":1},\"references\":{}}},{\"id\":\"eb0df37e-eb33-5e00-8577-a66756ecfc15\",\"asset\":\"92a3a092-1cc7-5a0e-8568-09927fbbb9c0\",\"enabled\":true,\"parameters\":{},\"component\":{\"type\":\"project.Interaction\",\"version\":1,\"values\":{\"doorOpen\":false},\"references\":{}}}],\"data\":[]}"
+end
